@@ -316,7 +316,8 @@
     "joemillerscomple00mill#57",
     "joemillerscomple00mill#58",
     "joemillerscomple00mill#59",
-    "joemillerscomple00mill#60"
+    "joemillerscomple00mill#60",
+    "joemillerscomple00mill#61"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -618,15 +619,16 @@
     "فداءالنبيل",
     "أذناللصوعقدالنبيل",
     "ملكالدواجنوترجمانالجان",
-    "أنفالإمبراطورونعلالإسكافي"
+    "أنفالإمبراطورونعلالإسكافي",
+    "كبرياءالسائقوالعربةالفخمة"
   ],
   "last_story": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "identifier": "joemillerscomple00mill",
-    "story_index": 60,
-    "title": "أنف الإمبراطور ونعل الإسكافي",
-    "key": "joemillerscomple00mill#60",
-    "title_fp": "أنفالإمبراطورونعلالإسكافي"
+    "story_index": 61,
+    "title": "كبرياء السائق والعربة الفخمة",
+    "key": "joemillerscomple00mill#61",
+    "title_fp": "كبرياءالسائقوالعربةالفخمة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
