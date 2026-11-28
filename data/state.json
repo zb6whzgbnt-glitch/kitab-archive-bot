@@ -315,7 +315,8 @@
     "joemillerscomple00mill#56",
     "joemillerscomple00mill#57",
     "joemillerscomple00mill#58",
-    "joemillerscomple00mill#59"
+    "joemillerscomple00mill#59",
+    "joemillerscomple00mill#60"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -616,15 +617,16 @@
     "دعابةالفخاريوملاكالطريق",
     "فداءالنبيل",
     "أذناللصوعقدالنبيل",
-    "ملكالدواجنوترجمانالجان"
+    "ملكالدواجنوترجمانالجان",
+    "أنفالإمبراطورونعلالإسكافي"
   ],
   "last_story": {
     "date": "2026-11-28",
     "identifier": "joemillerscomple00mill",
-    "story_index": 59,
-    "title": "ملك الدواجن وترجمان الجان",
-    "key": "joemillerscomple00mill#59",
-    "title_fp": "ملكالدواجنوترجمانالجان"
+    "story_index": 60,
+    "title": "أنف الإمبراطور ونعل الإسكافي",
+    "key": "joemillerscomple00mill#60",
+    "title_fp": "أنفالإمبراطورونعلالإسكافي"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
