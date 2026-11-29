@@ -318,7 +318,8 @@
     "joemillerscomple00mill#59",
     "joemillerscomple00mill#60",
     "joemillerscomple00mill#61",
-    "joemillerscomple00mill#62"
+    "joemillerscomple00mill#62",
+    "joemillerscomple00mill#63"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -622,15 +623,16 @@
     "ملكالدواجنوترجمانالجان",
     "أنفالإمبراطورونعلالإسكافي",
     "كبرياءالسائقوالعربةالفخمة",
-    "لسانشيريدانالسليطونوادرالإنجليز"
+    "لسانشيريدانالسليطونوادرالإنجليز",
+    "شلنمقابللسان"
   ],
   "last_story": {
     "date": "2026-11-29",
     "identifier": "joemillerscomple00mill",
-    "story_index": 62,
-    "title": "لسان شيريدان السليط ونوادر الإنجليز",
-    "key": "joemillerscomple00mill#62",
-    "title_fp": "لسانشيريدانالسليطونوادرالإنجليز"
+    "story_index": 63,
+    "title": "شلن مقابل لسان",
+    "key": "joemillerscomple00mill#63",
+    "title_fp": "شلنمقابللسان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
