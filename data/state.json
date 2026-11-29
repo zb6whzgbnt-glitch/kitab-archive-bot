@@ -321,7 +321,8 @@
     "joemillerscomple00mill#62",
     "joemillerscomple00mill#63",
     "joemillerscomple00mill#64",
-    "joemillerscomple00mill#65"
+    "joemillerscomple00mill#65",
+    "joemillerscomple00mill#66"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -628,15 +629,16 @@
     "لسانشيريدانالسليطونوادرالإنجليز",
     "شلنمقابللسان",
     "شرارةالدهاء",
-    "البحاروالمحاميدرسفيالتواضع"
+    "البحاروالمحاميدرسفيالتواضع",
+    "حيلةالمحاروالمقعدالدافئ"
   ],
   "last_story": {
     "date": "2026-11-30",
     "identifier": "joemillerscomple00mill",
-    "story_index": 65,
-    "title": "البحار والمحامي: درس في التواضع",
-    "key": "joemillerscomple00mill#65",
-    "title_fp": "البحاروالمحاميدرسفيالتواضع"
+    "story_index": 66,
+    "title": "حيلة المحار والمقعد الدافئ",
+    "key": "joemillerscomple00mill#66",
+    "title_fp": "حيلةالمحاروالمقعدالدافئ"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
