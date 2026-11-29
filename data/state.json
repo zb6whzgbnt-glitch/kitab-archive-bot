@@ -319,7 +319,8 @@
     "joemillerscomple00mill#60",
     "joemillerscomple00mill#61",
     "joemillerscomple00mill#62",
-    "joemillerscomple00mill#63"
+    "joemillerscomple00mill#63",
+    "joemillerscomple00mill#64"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -624,15 +625,16 @@
     "أنفالإمبراطورونعلالإسكافي",
     "كبرياءالسائقوالعربةالفخمة",
     "لسانشيريدانالسليطونوادرالإنجليز",
-    "شلنمقابللسان"
+    "شلنمقابللسان",
+    "شرارةالدهاء"
   ],
   "last_story": {
     "date": "2026-11-29",
     "identifier": "joemillerscomple00mill",
-    "story_index": 63,
-    "title": "شلن مقابل لسان",
-    "key": "joemillerscomple00mill#63",
-    "title_fp": "شلنمقابللسان"
+    "story_index": 64,
+    "title": "شرارة الدهاء",
+    "key": "joemillerscomple00mill#64",
+    "title_fp": "شرارةالدهاء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
