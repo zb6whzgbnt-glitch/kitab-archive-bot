@@ -329,7 +329,8 @@
     "joemillerscomple00mill#70",
     "joemillerscomple00mill#71",
     "joemillerscomple00mill#72",
-    "joemillerscomple00mill#73"
+    "joemillerscomple00mill#73",
+    "joemillerscomple00mill#74"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -644,15 +645,16 @@
     "skippednonnarrativeitwassomeyearsagosaidintlieparliamenthouse",
     "نوادرالحكماءوالظرفاء",
     "جمجمةمنتصفالليل",
-    "قبضةالأدميرال"
+    "قبضةالأدميرال",
+    "موسىوحبلالنجاة"
   ],
   "last_story": {
     "date": "2026-12-01",
     "identifier": "joemillerscomple00mill",
-    "story_index": 73,
-    "title": "قبضة الأدميرال",
-    "key": "joemillerscomple00mill#73",
-    "title_fp": "قبضةالأدميرال"
+    "story_index": 74,
+    "title": "موسى وحبل النجاة",
+    "key": "joemillerscomple00mill#74",
+    "title_fp": "موسىوحبلالنجاة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
