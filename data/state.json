@@ -330,7 +330,8 @@
     "joemillerscomple00mill#71",
     "joemillerscomple00mill#72",
     "joemillerscomple00mill#73",
-    "joemillerscomple00mill#74"
+    "joemillerscomple00mill#74",
+    "joemillerscomple00mill#75"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -646,15 +647,16 @@
     "نوادرالحكماءوالظرفاء",
     "جمجمةمنتصفالليل",
     "قبضةالأدميرال",
-    "موسىوحبلالنجاة"
+    "موسىوحبلالنجاة",
+    "قلمالدكتوروارنرالخالد"
   ],
   "last_story": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "identifier": "joemillerscomple00mill",
-    "story_index": 74,
-    "title": "موسى وحبل النجاة",
-    "key": "joemillerscomple00mill#74",
-    "title_fp": "موسىوحبلالنجاة"
+    "story_index": 75,
+    "title": "قلم الدكتور وارنر الخالد",
+    "key": "joemillerscomple00mill#75",
+    "title_fp": "قلمالدكتوروارنرالخالد"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
