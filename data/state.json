@@ -331,7 +331,9 @@
     "joemillerscomple00mill#72",
     "joemillerscomple00mill#73",
     "joemillerscomple00mill#74",
-    "joemillerscomple00mill#75"
+    "joemillerscomple00mill#75",
+    "joemillerscomple00mill#76",
+    "joemillerscomple00mill#77"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -648,15 +650,17 @@
     "جمجمةمنتصفالليل",
     "قبضةالأدميرال",
     "موسىوحبلالنجاة",
-    "قلمالدكتوروارنرالخالد"
+    "قلمالدكتوروارنرالخالد",
+    "skippedshortshewashuggingherselfinthoughtsthatexceedinglyflatteredh",
+    "شهامةالبحاروالنزالالأعزل"
   ],
   "last_story": {
     "date": "2026-12-02",
     "identifier": "joemillerscomple00mill",
-    "story_index": 75,
-    "title": "قلم الدكتور وارنر الخالد",
-    "key": "joemillerscomple00mill#75",
-    "title_fp": "قلمالدكتوروارنرالخالد"
+    "story_index": 77,
+    "title": "شهامة البحار والنزال الأعزل",
+    "key": "joemillerscomple00mill#77",
+    "title_fp": "شهامةالبحاروالنزالالأعزل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
