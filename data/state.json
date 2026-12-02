@@ -334,7 +334,9 @@
     "joemillerscomple00mill#75",
     "joemillerscomple00mill#76",
     "joemillerscomple00mill#77",
-    "joemillerscomple00mill#79"
+    "joemillerscomple00mill#79",
+    "joemillerscomple00mill#80",
+    "joemillerscomple00mill#81"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -654,15 +656,17 @@
     "قلمالدكتوروارنرالخالد",
     "skippedshortshewashuggingherselfinthoughtsthatexceedinglyflatteredh",
     "شهامةالبحاروالنزالالأعزل",
-    "حيلةالصيادوالجلداتالمائة"
+    "حيلةالصيادوالجلداتالمائة",
+    "skippedshortifyourlordshipwishestohavethefishyoumustorderme",
+    "الشاهداللبيبوالمحاميالمغلوب"
   ],
   "last_story": {
     "date": "2026-12-02",
     "identifier": "joemillerscomple00mill",
-    "story_index": 79,
-    "title": "حيلة الصياد والجلدات المائة",
-    "key": "joemillerscomple00mill#79",
-    "title_fp": "حيلةالصيادوالجلداتالمائة"
+    "story_index": 81,
+    "title": "الشاهد اللبيب والمحامي المغلوب",
+    "key": "joemillerscomple00mill#81",
+    "title_fp": "الشاهداللبيبوالمحاميالمغلوب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
