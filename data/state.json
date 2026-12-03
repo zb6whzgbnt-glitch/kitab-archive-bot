@@ -337,7 +337,8 @@
     "joemillerscomple00mill#79",
     "joemillerscomple00mill#80",
     "joemillerscomple00mill#81",
-    "joemillerscomple00mill#82"
+    "joemillerscomple00mill#82",
+    "joemillerscomple00mill#83"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -660,15 +661,16 @@
     "حيلةالصيادوالجلداتالمائة",
     "skippedshortifyourlordshipwishestohavethefishyoumustorderme",
     "الشاهداللبيبوالمحاميالمغلوب",
-    "اعترافاللصالذكي"
+    "اعترافاللصالذكي",
+    "غفلةالساعةالواحدة"
   ],
   "last_story": {
     "date": "2026-12-03",
     "identifier": "joemillerscomple00mill",
-    "story_index": 82,
-    "title": "اعتراف اللص الذكي",
-    "key": "joemillerscomple00mill#82",
-    "title_fp": "اعترافاللصالذكي"
+    "story_index": 83,
+    "title": "غفلة الساعة الواحدة",
+    "key": "joemillerscomple00mill#83",
+    "title_fp": "غفلةالساعةالواحدة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
