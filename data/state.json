@@ -338,7 +338,8 @@
     "joemillerscomple00mill#80",
     "joemillerscomple00mill#81",
     "joemillerscomple00mill#82",
-    "joemillerscomple00mill#83"
+    "joemillerscomple00mill#83",
+    "joemillerscomple00mill#84"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -662,15 +663,16 @@
     "skippedshortifyourlordshipwishestohavethefishyoumustorderme",
     "الشاهداللبيبوالمحاميالمغلوب",
     "اعترافاللصالذكي",
-    "غفلةالساعةالواحدة"
+    "غفلةالساعةالواحدة",
+    "نومالغلاموكنزالجيب"
   ],
   "last_story": {
     "date": "2026-12-03",
     "identifier": "joemillerscomple00mill",
-    "story_index": 83,
-    "title": "غفلة الساعة الواحدة",
-    "key": "joemillerscomple00mill#83",
-    "title_fp": "غفلةالساعةالواحدة"
+    "story_index": 84,
+    "title": "نوم الغلام وكنز الجيب",
+    "key": "joemillerscomple00mill#84",
+    "title_fp": "نومالغلاموكنزالجيب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
