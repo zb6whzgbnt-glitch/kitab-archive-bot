@@ -339,7 +339,8 @@
     "joemillerscomple00mill#81",
     "joemillerscomple00mill#82",
     "joemillerscomple00mill#83",
-    "joemillerscomple00mill#84"
+    "joemillerscomple00mill#84",
+    "joemillerscomple00mill#85"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -664,15 +665,16 @@
     "الشاهداللبيبوالمحاميالمغلوب",
     "اعترافاللصالذكي",
     "غفلةالساعةالواحدة",
-    "نومالغلاموكنزالجيب"
+    "نومالغلاموكنزالجيب",
+    "مواجهةالأسطورةارسكينوالقاضي"
   ],
   "last_story": {
     "date": "2026-12-03",
     "identifier": "joemillerscomple00mill",
-    "story_index": 84,
-    "title": "نوم الغلام وكنز الجيب",
-    "key": "joemillerscomple00mill#84",
-    "title_fp": "نومالغلاموكنزالجيب"
+    "story_index": 85,
+    "title": "مواجهة الأسطورة: ارسكين والقاضي",
+    "key": "joemillerscomple00mill#85",
+    "title_fp": "مواجهةالأسطورةارسكينوالقاضي"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
