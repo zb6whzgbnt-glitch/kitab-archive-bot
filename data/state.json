@@ -336,7 +336,8 @@
     "joemillerscomple00mill#77",
     "joemillerscomple00mill#79",
     "joemillerscomple00mill#80",
-    "joemillerscomple00mill#81"
+    "joemillerscomple00mill#81",
+    "joemillerscomple00mill#82"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -658,15 +659,16 @@
     "شهامةالبحاروالنزالالأعزل",
     "حيلةالصيادوالجلداتالمائة",
     "skippedshortifyourlordshipwishestohavethefishyoumustorderme",
-    "الشاهداللبيبوالمحاميالمغلوب"
+    "الشاهداللبيبوالمحاميالمغلوب",
+    "اعترافاللصالذكي"
   ],
   "last_story": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "identifier": "joemillerscomple00mill",
-    "story_index": 81,
-    "title": "الشاهد اللبيب والمحامي المغلوب",
-    "key": "joemillerscomple00mill#81",
-    "title_fp": "الشاهداللبيبوالمحاميالمغلوب"
+    "story_index": 82,
+    "title": "اعتراف اللص الذكي",
+    "key": "joemillerscomple00mill#82",
+    "title_fp": "اعترافاللصالذكي"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
