@@ -340,7 +340,8 @@
     "joemillerscomple00mill#82",
     "joemillerscomple00mill#83",
     "joemillerscomple00mill#84",
-    "joemillerscomple00mill#85"
+    "joemillerscomple00mill#85",
+    "joemillerscomple00mill#86"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -666,15 +667,16 @@
     "اعترافاللصالذكي",
     "غفلةالساعةالواحدة",
     "نومالغلاموكنزالجيب",
-    "مواجهةالأسطورةارسكينوالقاضي"
+    "مواجهةالأسطورةارسكينوالقاضي",
+    "حيلةاللوردودواءالسائق"
   ],
   "last_story": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "identifier": "joemillerscomple00mill",
-    "story_index": 85,
-    "title": "مواجهة الأسطورة: ارسكين والقاضي",
-    "key": "joemillerscomple00mill#85",
-    "title_fp": "مواجهةالأسطورةارسكينوالقاضي"
+    "story_index": 86,
+    "title": "حيلة اللورد ودواء السائق",
+    "key": "joemillerscomple00mill#86",
+    "title_fp": "حيلةاللوردودواءالسائق"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
