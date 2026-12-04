@@ -343,7 +343,8 @@
     "joemillerscomple00mill#85",
     "joemillerscomple00mill#86",
     "joemillerscomple00mill#87",
-    "joemillerscomple00mill#88"
+    "joemillerscomple00mill#88",
+    "joemillerscomple00mill#89"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -672,15 +673,16 @@
     "مواجهةالأسطورةارسكينوالقاضي",
     "حيلةاللوردودواءالسائق",
     "حيلةيوهانونهبالقصر",
-    "الموقدالناريوكنزالطبيب"
+    "الموقدالناريوكنزالطبيب",
+    "قبعةالدكتورمونسيالمبتلة"
   ],
   "last_story": {
     "date": "2026-12-05",
     "identifier": "joemillerscomple00mill",
-    "story_index": 88,
-    "title": "الموقد الناري وكنز الطبيب",
-    "key": "joemillerscomple00mill#88",
-    "title_fp": "الموقدالناريوكنزالطبيب"
+    "story_index": 89,
+    "title": "قبعة الدكتور مونسي المبتلة",
+    "key": "joemillerscomple00mill#89",
+    "title_fp": "قبعةالدكتورمونسيالمبتلة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
