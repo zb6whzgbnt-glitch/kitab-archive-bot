@@ -341,7 +341,8 @@
     "joemillerscomple00mill#83",
     "joemillerscomple00mill#84",
     "joemillerscomple00mill#85",
-    "joemillerscomple00mill#86"
+    "joemillerscomple00mill#86",
+    "joemillerscomple00mill#87"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -668,15 +669,16 @@
     "غفلةالساعةالواحدة",
     "نومالغلاموكنزالجيب",
     "مواجهةالأسطورةارسكينوالقاضي",
-    "حيلةاللوردودواءالسائق"
+    "حيلةاللوردودواءالسائق",
+    "حيلةيوهانونهبالقصر"
   ],
   "last_story": {
     "date": "2026-12-04",
     "identifier": "joemillerscomple00mill",
-    "story_index": 86,
-    "title": "حيلة اللورد ودواء السائق",
-    "key": "joemillerscomple00mill#86",
-    "title_fp": "حيلةاللوردودواءالسائق"
+    "story_index": 87,
+    "title": "حيلة يوهان ونهب القصر",
+    "key": "joemillerscomple00mill#87",
+    "title_fp": "حيلةيوهانونهبالقصر"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
