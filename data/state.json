@@ -345,7 +345,8 @@
     "joemillerscomple00mill#87",
     "joemillerscomple00mill#88",
     "joemillerscomple00mill#89",
-    "joemillerscomple00mill#90"
+    "joemillerscomple00mill#90",
+    "joemillerscomple00mill#91"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -676,15 +677,16 @@
     "حيلةيوهانونهبالقصر",
     "الموقدالناريوكنزالطبيب",
     "قبعةالدكتورمونسيالمبتلة",
-    "عجلةفرعونوالسمكالطائر"
+    "عجلةفرعونوالسمكالطائر",
+    "صراعالصواريوحكاياتالبحارة"
   ],
   "last_story": {
     "date": "2026-12-05",
     "identifier": "joemillerscomple00mill",
-    "story_index": 90,
-    "title": "عجلة فرعون والسمك الطائر",
-    "key": "joemillerscomple00mill#90",
-    "title_fp": "عجلةفرعونوالسمكالطائر"
+    "story_index": 91,
+    "title": "صراع الصواري وحكايات البحارة",
+    "key": "joemillerscomple00mill#91",
+    "title_fp": "صراعالصواريوحكاياتالبحارة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
