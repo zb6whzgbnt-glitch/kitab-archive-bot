@@ -346,7 +346,8 @@
     "joemillerscomple00mill#88",
     "joemillerscomple00mill#89",
     "joemillerscomple00mill#90",
-    "joemillerscomple00mill#91"
+    "joemillerscomple00mill#91",
+    "joemillerscomple00mill#92"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -678,15 +679,16 @@
     "الموقدالناريوكنزالطبيب",
     "قبعةالدكتورمونسيالمبتلة",
     "عجلةفرعونوالسمكالطائر",
-    "صراعالصواريوحكاياتالبحارة"
+    "صراعالصواريوحكاياتالبحارة",
+    "البحارواللصالجريء"
   ],
   "last_story": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "identifier": "joemillerscomple00mill",
-    "story_index": 91,
-    "title": "صراع الصواري وحكايات البحارة",
-    "key": "joemillerscomple00mill#91",
-    "title_fp": "صراعالصواريوحكاياتالبحارة"
+    "story_index": 92,
+    "title": "البحار واللص الجريء",
+    "key": "joemillerscomple00mill#92",
+    "title_fp": "البحارواللصالجريء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
