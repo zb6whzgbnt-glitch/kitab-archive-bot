@@ -349,7 +349,8 @@
     "joemillerscomple00mill#91",
     "joemillerscomple00mill#92",
     "joemillerscomple00mill#93",
-    "joemillerscomple00mill#94"
+    "joemillerscomple00mill#94",
+    "joemillerscomple00mill#95"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -684,15 +685,16 @@
     "صراعالصواريوحكاياتالبحارة",
     "البحارواللصالجريء",
     "رهانالعاريوالمتجرد",
-    "قردالدوقوالفارسالصغير"
+    "قردالدوقوالفارسالصغير",
+    "سيفالممثلولسانالدائن"
   ],
   "last_story": {
     "date": "2026-12-06",
     "identifier": "joemillerscomple00mill",
-    "story_index": 94,
-    "title": "قرد الدوق والفارس الصغير",
-    "key": "joemillerscomple00mill#94",
-    "title_fp": "قردالدوقوالفارسالصغير"
+    "story_index": 95,
+    "title": "سيف الممثل ولسان الدائن",
+    "key": "joemillerscomple00mill#95",
+    "title_fp": "سيفالممثلولسانالدائن"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
