@@ -350,7 +350,8 @@
     "joemillerscomple00mill#92",
     "joemillerscomple00mill#93",
     "joemillerscomple00mill#94",
-    "joemillerscomple00mill#95"
+    "joemillerscomple00mill#95",
+    "joemillerscomple00mill#96"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -686,15 +687,16 @@
     "البحارواللصالجريء",
     "رهانالعاريوالمتجرد",
     "قردالدوقوالفارسالصغير",
-    "سيفالممثلولسانالدائن"
+    "سيفالممثلولسانالدائن",
+    "حصانالكويكرالعنيد"
   ],
   "last_story": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "identifier": "joemillerscomple00mill",
-    "story_index": 95,
-    "title": "سيف الممثل ولسان الدائن",
-    "key": "joemillerscomple00mill#95",
-    "title_fp": "سيفالممثلولسانالدائن"
+    "story_index": 96,
+    "title": "حصان الكويكر العنيد",
+    "key": "joemillerscomple00mill#96",
+    "title_fp": "حصانالكويكرالعنيد"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
