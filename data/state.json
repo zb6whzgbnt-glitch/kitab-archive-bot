@@ -352,7 +352,8 @@
     "joemillerscomple00mill#94",
     "joemillerscomple00mill#95",
     "joemillerscomple00mill#96",
-    "joemillerscomple00mill#97"
+    "joemillerscomple00mill#97",
+    "joemillerscomple00mill#98"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -690,15 +691,16 @@
     "قردالدوقوالفارسالصغير",
     "سيفالممثلولسانالدائن",
     "حصانالكويكرالعنيد",
-    "عريضةالشيطان"
+    "عريضةالشيطان",
+    "كبرياءاللوردودهاءالنقيب"
   ],
   "last_story": {
     "date": "2026-12-07",
     "identifier": "joemillerscomple00mill",
-    "story_index": 97,
-    "title": "عريضة الشيطان",
-    "key": "joemillerscomple00mill#97",
-    "title_fp": "عريضةالشيطان"
+    "story_index": 98,
+    "title": "كبرياء اللورد ودهاء النقيب",
+    "key": "joemillerscomple00mill#98",
+    "title_fp": "كبرياءاللوردودهاءالنقيب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
