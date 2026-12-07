@@ -353,7 +353,8 @@
     "joemillerscomple00mill#95",
     "joemillerscomple00mill#96",
     "joemillerscomple00mill#97",
-    "joemillerscomple00mill#98"
+    "joemillerscomple00mill#98",
+    "joemillerscomple00mill#99"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -692,15 +693,16 @@
     "سيفالممثلولسانالدائن",
     "حصانالكويكرالعنيد",
     "عريضةالشيطان",
-    "كبرياءاللوردودهاءالنقيب"
+    "كبرياءاللوردودهاءالنقيب",
+    "دهاءالمسافرووقاحةالثقلاء"
   ],
   "last_story": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "identifier": "joemillerscomple00mill",
-    "story_index": 98,
-    "title": "كبرياء اللورد ودهاء النقيب",
-    "key": "joemillerscomple00mill#98",
-    "title_fp": "كبرياءاللوردودهاءالنقيب"
+    "story_index": 99,
+    "title": "دهاء المسافر ووقاحة الثقلاء",
+    "key": "joemillerscomple00mill#99",
+    "title_fp": "دهاءالمسافرووقاحةالثقلاء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
