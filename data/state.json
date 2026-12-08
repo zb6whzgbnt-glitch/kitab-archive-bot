@@ -354,7 +354,8 @@
     "joemillerscomple00mill#96",
     "joemillerscomple00mill#97",
     "joemillerscomple00mill#98",
-    "joemillerscomple00mill#99"
+    "joemillerscomple00mill#99",
+    "joemillerscomple00mill#100"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -694,15 +695,16 @@
     "حصانالكويكرالعنيد",
     "عريضةالشيطان",
     "كبرياءاللوردودهاءالنقيب",
-    "دهاءالمسافرووقاحةالثقلاء"
+    "دهاءالمسافرووقاحةالثقلاء",
+    "شجاعةالبحاروكبرياءالعدالة"
   ],
   "last_story": {
     "date": "2026-12-08",
     "identifier": "joemillerscomple00mill",
-    "story_index": 99,
-    "title": "دهاء المسافر ووقاحة الثقلاء",
-    "key": "joemillerscomple00mill#99",
-    "title_fp": "دهاءالمسافرووقاحةالثقلاء"
+    "story_index": 100,
+    "title": "شجاعة البحار وكبرياء العدالة",
+    "key": "joemillerscomple00mill#100",
+    "title_fp": "شجاعةالبحاروكبرياءالعدالة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
