@@ -355,7 +355,8 @@
     "joemillerscomple00mill#97",
     "joemillerscomple00mill#98",
     "joemillerscomple00mill#99",
-    "joemillerscomple00mill#100"
+    "joemillerscomple00mill#100",
+    "joemillerscomple00mill#101"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -696,15 +697,16 @@
     "عريضةالشيطان",
     "كبرياءاللوردودهاءالنقيب",
     "دهاءالمسافرووقاحةالثقلاء",
-    "شجاعةالبحاروكبرياءالعدالة"
+    "شجاعةالبحاروكبرياءالعدالة",
+    "حيلةالنبيلوالجواهرالمزيفة"
   ],
   "last_story": {
     "date": "2026-12-08",
     "identifier": "joemillerscomple00mill",
-    "story_index": 100,
-    "title": "شجاعة البحار وكبرياء العدالة",
-    "key": "joemillerscomple00mill#100",
-    "title_fp": "شجاعةالبحاروكبرياءالعدالة"
+    "story_index": 101,
+    "title": "حيلة النبيل والجواهر المزيفة",
+    "key": "joemillerscomple00mill#101",
+    "title_fp": "حيلةالنبيلوالجواهرالمزيفة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
