@@ -357,7 +357,8 @@
     "joemillerscomple00mill#99",
     "joemillerscomple00mill#100",
     "joemillerscomple00mill#101",
-    "joemillerscomple00mill#102"
+    "joemillerscomple00mill#102",
+    "joemillerscomple00mill#103"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -700,15 +701,16 @@
     "دهاءالمسافرووقاحةالثقلاء",
     "شجاعةالبحاروكبرياءالعدالة",
     "حيلةالنبيلوالجواهرالمزيفة",
-    "فطنةالشاهدةوشركالقاضي"
+    "فطنةالشاهدةوشركالقاضي",
+    "الشاعرالمعدموشيوخحانةالشيطان"
   ],
   "last_story": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "identifier": "joemillerscomple00mill",
-    "story_index": 102,
-    "title": "فطنة الشاهدة وشرك القاضي",
-    "key": "joemillerscomple00mill#102",
-    "title_fp": "فطنةالشاهدةوشركالقاضي"
+    "story_index": 103,
+    "title": "الشاعر المعدم وشيوخ حانة الشيطان",
+    "key": "joemillerscomple00mill#103",
+    "title_fp": "الشاعرالمعدموشيوخحانةالشيطان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
