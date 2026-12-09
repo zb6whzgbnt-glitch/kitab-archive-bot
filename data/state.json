@@ -359,7 +359,8 @@
     "joemillerscomple00mill#101",
     "joemillerscomple00mill#102",
     "joemillerscomple00mill#103",
-    "joemillerscomple00mill#104"
+    "joemillerscomple00mill#104",
+    "joemillerscomple00mill#105"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -704,15 +705,16 @@
     "حيلةالنبيلوالجواهرالمزيفة",
     "فطنةالشاهدةوشركالقاضي",
     "الشاعرالمعدموشيوخحانةالشيطان",
-    "ثعلبالطالبووعاءالرئيس"
+    "ثعلبالطالبووعاءالرئيس",
+    "قلنسوةالخديعة"
   ],
   "last_story": {
     "date": "2026-12-09",
     "identifier": "joemillerscomple00mill",
-    "story_index": 104,
-    "title": "ثعلب الطالب ووعاء الرئيس",
-    "key": "joemillerscomple00mill#104",
-    "title_fp": "ثعلبالطالبووعاءالرئيس"
+    "story_index": 105,
+    "title": "قلنسوة الخديعة",
+    "key": "joemillerscomple00mill#105",
+    "title_fp": "قلنسوةالخديعة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
