@@ -358,7 +358,8 @@
     "joemillerscomple00mill#100",
     "joemillerscomple00mill#101",
     "joemillerscomple00mill#102",
-    "joemillerscomple00mill#103"
+    "joemillerscomple00mill#103",
+    "joemillerscomple00mill#104"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -702,15 +703,16 @@
     "شجاعةالبحاروكبرياءالعدالة",
     "حيلةالنبيلوالجواهرالمزيفة",
     "فطنةالشاهدةوشركالقاضي",
-    "الشاعرالمعدموشيوخحانةالشيطان"
+    "الشاعرالمعدموشيوخحانةالشيطان",
+    "ثعلبالطالبووعاءالرئيس"
   ],
   "last_story": {
     "date": "2026-12-09",
     "identifier": "joemillerscomple00mill",
-    "story_index": 103,
-    "title": "الشاعر المعدم وشيوخ حانة الشيطان",
-    "key": "joemillerscomple00mill#103",
-    "title_fp": "الشاعرالمعدموشيوخحانةالشيطان"
+    "story_index": 104,
+    "title": "ثعلب الطالب ووعاء الرئيس",
+    "key": "joemillerscomple00mill#104",
+    "title_fp": "ثعلبالطالبووعاءالرئيس"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
