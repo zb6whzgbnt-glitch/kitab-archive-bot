@@ -360,7 +360,8 @@
     "joemillerscomple00mill#102",
     "joemillerscomple00mill#103",
     "joemillerscomple00mill#104",
-    "joemillerscomple00mill#105"
+    "joemillerscomple00mill#105",
+    "joemillerscomple00mill#106"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -706,15 +707,16 @@
     "فطنةالشاهدةوشركالقاضي",
     "الشاعرالمعدموشيوخحانةالشيطان",
     "ثعلبالطالبووعاءالرئيس",
-    "قلنسوةالخديعة"
+    "قلنسوةالخديعة",
+    "طبولالضابطوحيلةالنحاس"
   ],
   "last_story": {
     "date": "2026-12-09",
     "identifier": "joemillerscomple00mill",
-    "story_index": 105,
-    "title": "قلنسوة الخديعة",
-    "key": "joemillerscomple00mill#105",
-    "title_fp": "قلنسوةالخديعة"
+    "story_index": 106,
+    "title": "طبول الضابط وحيلة النحاس",
+    "key": "joemillerscomple00mill#106",
+    "title_fp": "طبولالضابطوحيلةالنحاس"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
