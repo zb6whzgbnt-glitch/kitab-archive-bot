@@ -363,7 +363,8 @@
     "joemillerscomple00mill#105",
     "joemillerscomple00mill#106",
     "joemillerscomple00mill#107",
-    "joemillerscomple00mill#108"
+    "joemillerscomple00mill#108",
+    "joemillerscomple00mill#109"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -712,15 +713,16 @@
     "قلنسوةالخديعة",
     "طبولالضابطوحيلةالنحاس",
     "شياطينالرأسوحيلةسيلدن",
-    "ذيلالخنزيرةولحيةدنكان"
+    "ذيلالخنزيرةولحيةدنكان",
+    "لسعةالردعلىكبرالضابط"
   ],
   "last_story": {
     "date": "2026-12-10",
     "identifier": "joemillerscomple00mill",
-    "story_index": 108,
-    "title": "ذيل الخنزيرة ولحية دنكان",
-    "key": "joemillerscomple00mill#108",
-    "title_fp": "ذيلالخنزيرةولحيةدنكان"
+    "story_index": 109,
+    "title": "لسعة الرد على كبر الضابط",
+    "key": "joemillerscomple00mill#109",
+    "title_fp": "لسعةالردعلىكبرالضابط"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
