@@ -361,7 +361,8 @@
     "joemillerscomple00mill#103",
     "joemillerscomple00mill#104",
     "joemillerscomple00mill#105",
-    "joemillerscomple00mill#106"
+    "joemillerscomple00mill#106",
+    "joemillerscomple00mill#107"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -708,15 +709,16 @@
     "الشاعرالمعدموشيوخحانةالشيطان",
     "ثعلبالطالبووعاءالرئيس",
     "قلنسوةالخديعة",
-    "طبولالضابطوحيلةالنحاس"
+    "طبولالضابطوحيلةالنحاس",
+    "شياطينالرأسوحيلةسيلدن"
   ],
   "last_story": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "identifier": "joemillerscomple00mill",
-    "story_index": 106,
-    "title": "طبول الضابط وحيلة النحاس",
-    "key": "joemillerscomple00mill#106",
-    "title_fp": "طبولالضابطوحيلةالنحاس"
+    "story_index": 107,
+    "title": "شياطين الرأس وحيلة سيلدن",
+    "key": "joemillerscomple00mill#107",
+    "title_fp": "شياطينالرأسوحيلةسيلدن"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
