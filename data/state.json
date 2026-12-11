@@ -367,7 +367,8 @@
     "joemillerscomple00mill#109",
     "joemillerscomple00mill#110",
     "joemillerscomple00mill#111",
-    "joemillerscomple00mill#112"
+    "joemillerscomple00mill#112",
+    "joemillerscomple00mill#113"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -720,15 +721,16 @@
     "لسعةالردعلىكبرالضابط",
     "skippedshort1174thefollowingstorywasrelatedbythenabobofarcot",
     "المحاميوالكرةالضائعة",
-    "الشاعروالخماروالأسئلةالأربعة"
+    "الشاعروالخماروالأسئلةالأربعة",
+    "شبحالليلولسانالقس"
   ],
   "last_story": {
     "date": "2026-12-11",
     "identifier": "joemillerscomple00mill",
-    "story_index": 112,
-    "title": "الشاعر والخمار والأسئلة الأربعة",
-    "key": "joemillerscomple00mill#112",
-    "title_fp": "الشاعروالخماروالأسئلةالأربعة"
+    "story_index": 113,
+    "title": "شبح الليل ولسان القس",
+    "key": "joemillerscomple00mill#113",
+    "title_fp": "شبحالليلولسانالقس"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
