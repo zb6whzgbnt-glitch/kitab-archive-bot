@@ -368,7 +368,8 @@
     "joemillerscomple00mill#110",
     "joemillerscomple00mill#111",
     "joemillerscomple00mill#112",
-    "joemillerscomple00mill#113"
+    "joemillerscomple00mill#113",
+    "joemillerscomple00mill#114"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -722,15 +723,16 @@
     "skippedshort1174thefollowingstorywasrelatedbythenabobofarcot",
     "المحاميوالكرةالضائعة",
     "الشاعروالخماروالأسئلةالأربعة",
-    "شبحالليلولسانالقس"
+    "شبحالليلولسانالقس",
+    "طيفالرومانوالمخترعالألماني"
   ],
   "last_story": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "identifier": "joemillerscomple00mill",
-    "story_index": 113,
-    "title": "شبح الليل ولسان القس",
-    "key": "joemillerscomple00mill#113",
-    "title_fp": "شبحالليلولسانالقس"
+    "story_index": 114,
+    "title": "طيف الرومان والمخترع الألماني",
+    "key": "joemillerscomple00mill#114",
+    "title_fp": "طيفالرومانوالمخترعالألماني"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
