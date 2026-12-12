@@ -369,7 +369,8 @@
     "joemillerscomple00mill#111",
     "joemillerscomple00mill#112",
     "joemillerscomple00mill#113",
-    "joemillerscomple00mill#114"
+    "joemillerscomple00mill#114",
+    "joemillerscomple00mill#115"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -724,15 +725,16 @@
     "المحاميوالكرةالضائعة",
     "الشاعروالخماروالأسئلةالأربعة",
     "شبحالليلولسانالقس",
-    "طيفالرومانوالمخترعالألماني"
+    "طيفالرومانوالمخترعالألماني",
+    "ذكاءنويوشرطالثلاثة"
   ],
   "last_story": {
     "date": "2026-12-12",
     "identifier": "joemillerscomple00mill",
-    "story_index": 114,
-    "title": "طيف الرومان والمخترع الألماني",
-    "key": "joemillerscomple00mill#114",
-    "title_fp": "طيفالرومانوالمخترعالألماني"
+    "story_index": 115,
+    "title": "ذكاء نوي وشرط الثلاثة",
+    "key": "joemillerscomple00mill#115",
+    "title_fp": "ذكاءنويوشرطالثلاثة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
