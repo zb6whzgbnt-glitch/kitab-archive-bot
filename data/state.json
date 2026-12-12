@@ -371,7 +371,8 @@
     "joemillerscomple00mill#113",
     "joemillerscomple00mill#114",
     "joemillerscomple00mill#115",
-    "joemillerscomple00mill#116"
+    "joemillerscomple00mill#116",
+    "joemillerscomple00mill#117"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -728,15 +729,16 @@
     "شبحالليلولسانالقس",
     "طيفالرومانوالمخترعالألماني",
     "ذكاءنويوشرطالثلاثة",
-    "حبلالجشع"
+    "حبلالجشع",
+    "حديقةالانتقام"
   ],
   "last_story": {
     "date": "2026-12-12",
     "identifier": "joemillerscomple00mill",
-    "story_index": 116,
-    "title": "حبل الجشع",
-    "key": "joemillerscomple00mill#116",
-    "title_fp": "حبلالجشع"
+    "story_index": 117,
+    "title": "حديقة الانتقام",
+    "key": "joemillerscomple00mill#117",
+    "title_fp": "حديقةالانتقام"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
