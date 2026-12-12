@@ -370,7 +370,8 @@
     "joemillerscomple00mill#112",
     "joemillerscomple00mill#113",
     "joemillerscomple00mill#114",
-    "joemillerscomple00mill#115"
+    "joemillerscomple00mill#115",
+    "joemillerscomple00mill#116"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -726,15 +727,16 @@
     "الشاعروالخماروالأسئلةالأربعة",
     "شبحالليلولسانالقس",
     "طيفالرومانوالمخترعالألماني",
-    "ذكاءنويوشرطالثلاثة"
+    "ذكاءنويوشرطالثلاثة",
+    "حبلالجشع"
   ],
   "last_story": {
     "date": "2026-12-12",
     "identifier": "joemillerscomple00mill",
-    "story_index": 115,
-    "title": "ذكاء نوي وشرط الثلاثة",
-    "key": "joemillerscomple00mill#115",
-    "title_fp": "ذكاءنويوشرطالثلاثة"
+    "story_index": 116,
+    "title": "حبل الجشع",
+    "key": "joemillerscomple00mill#116",
+    "title_fp": "حبلالجشع"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
