@@ -372,7 +372,8 @@
     "joemillerscomple00mill#114",
     "joemillerscomple00mill#115",
     "joemillerscomple00mill#116",
-    "joemillerscomple00mill#117"
+    "joemillerscomple00mill#117",
+    "joemillerscomple00mill#118"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -730,15 +731,16 @@
     "طيفالرومانوالمخترعالألماني",
     "ذكاءنويوشرطالثلاثة",
     "حبلالجشع",
-    "حديقةالانتقام"
+    "حديقةالانتقام",
+    "حكمةالشواية"
   ],
   "last_story": {
     "date": "2026-12-12",
     "identifier": "joemillerscomple00mill",
-    "story_index": 117,
-    "title": "حديقة الانتقام",
-    "key": "joemillerscomple00mill#117",
-    "title_fp": "حديقةالانتقام"
+    "story_index": 118,
+    "title": "حكمة الشواية",
+    "key": "joemillerscomple00mill#118",
+    "title_fp": "حكمةالشواية"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
