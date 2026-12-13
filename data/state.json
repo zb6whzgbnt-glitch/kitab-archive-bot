@@ -373,7 +373,8 @@
     "joemillerscomple00mill#115",
     "joemillerscomple00mill#116",
     "joemillerscomple00mill#117",
-    "joemillerscomple00mill#118"
+    "joemillerscomple00mill#118",
+    "joemillerscomple00mill#119"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -732,15 +733,16 @@
     "ذكاءنويوشرطالثلاثة",
     "حبلالجشع",
     "حديقةالانتقام",
-    "حكمةالشواية"
+    "حكمةالشواية",
+    "سبابةالعذراءوغليونالفيلسوف"
   ],
   "last_story": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "identifier": "joemillerscomple00mill",
-    "story_index": 118,
-    "title": "حكمة الشواية",
-    "key": "joemillerscomple00mill#118",
-    "title_fp": "حكمةالشواية"
+    "story_index": 119,
+    "title": "سبابة العذراء وغليون الفيلسوف",
+    "key": "joemillerscomple00mill#119",
+    "title_fp": "سبابةالعذراءوغليونالفيلسوف"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
