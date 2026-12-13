@@ -374,7 +374,8 @@
     "joemillerscomple00mill#116",
     "joemillerscomple00mill#117",
     "joemillerscomple00mill#118",
-    "joemillerscomple00mill#119"
+    "joemillerscomple00mill#119",
+    "joemillerscomple00mill#120"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -734,15 +735,16 @@
     "حبلالجشع",
     "حديقةالانتقام",
     "حكمةالشواية",
-    "سبابةالعذراءوغليونالفيلسوف"
+    "سبابةالعذراءوغليونالفيلسوف",
+    "فراسةالأعمىفيأسنانالحسناء"
   ],
   "last_story": {
     "date": "2026-12-13",
     "identifier": "joemillerscomple00mill",
-    "story_index": 119,
-    "title": "سبابة العذراء وغليون الفيلسوف",
-    "key": "joemillerscomple00mill#119",
-    "title_fp": "سبابةالعذراءوغليونالفيلسوف"
+    "story_index": 120,
+    "title": "فراسة الأعمى في أسنان الحسناء",
+    "key": "joemillerscomple00mill#120",
+    "title_fp": "فراسةالأعمىفيأسنانالحسناء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
