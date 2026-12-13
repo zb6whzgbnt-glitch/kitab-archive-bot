@@ -375,7 +375,8 @@
     "joemillerscomple00mill#117",
     "joemillerscomple00mill#118",
     "joemillerscomple00mill#119",
-    "joemillerscomple00mill#120"
+    "joemillerscomple00mill#120",
+    "joemillerscomple00mill#121"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -736,15 +737,16 @@
     "حديقةالانتقام",
     "حكمةالشواية",
     "سبابةالعذراءوغليونالفيلسوف",
-    "فراسةالأعمىفيأسنانالحسناء"
+    "فراسةالأعمىفيأسنانالحسناء",
+    "وعدالجنرالودهاءالسلطان"
   ],
   "last_story": {
     "date": "2026-12-13",
     "identifier": "joemillerscomple00mill",
-    "story_index": 120,
-    "title": "فراسة الأعمى في أسنان الحسناء",
-    "key": "joemillerscomple00mill#120",
-    "title_fp": "فراسةالأعمىفيأسنانالحسناء"
+    "story_index": 121,
+    "title": "وعد الجنرال ودهاء السلطان",
+    "key": "joemillerscomple00mill#121",
+    "title_fp": "وعدالجنرالودهاءالسلطان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
