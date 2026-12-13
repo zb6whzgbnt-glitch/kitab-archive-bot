@@ -376,7 +376,8 @@
     "joemillerscomple00mill#118",
     "joemillerscomple00mill#119",
     "joemillerscomple00mill#120",
-    "joemillerscomple00mill#121"
+    "joemillerscomple00mill#121",
+    "joemillerscomple00mill#122"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -738,15 +739,16 @@
     "حكمةالشواية",
     "سبابةالعذراءوغليونالفيلسوف",
     "فراسةالأعمىفيأسنانالحسناء",
-    "وعدالجنرالودهاءالسلطان"
+    "وعدالجنرالودهاءالسلطان",
+    "الدرةوالفرنسيوالحمال"
   ],
   "last_story": {
     "date": "2026-12-13",
     "identifier": "joemillerscomple00mill",
-    "story_index": 121,
-    "title": "وعد الجنرال ودهاء السلطان",
-    "key": "joemillerscomple00mill#121",
-    "title_fp": "وعدالجنرالودهاءالسلطان"
+    "story_index": 122,
+    "title": "الدرة والفرنسي والحمال",
+    "key": "joemillerscomple00mill#122",
+    "title_fp": "الدرةوالفرنسيوالحمال"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
