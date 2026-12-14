@@ -378,7 +378,8 @@
     "joemillerscomple00mill#120",
     "joemillerscomple00mill#121",
     "joemillerscomple00mill#122",
-    "joemillerscomple00mill#123"
+    "joemillerscomple00mill#123",
+    "joemillerscomple00mill#124"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -742,15 +743,16 @@
     "فراسةالأعمىفيأسنانالحسناء",
     "وعدالجنرالودهاءالسلطان",
     "الدرةوالفرنسيوالحمال",
-    "فطنةالمملوكونجاةالرقبة"
+    "فطنةالمملوكونجاةالرقبة",
+    "الأكولوالجنرال"
   ],
   "last_story": {
     "date": "2026-12-14",
     "identifier": "joemillerscomple00mill",
-    "story_index": 123,
-    "title": "فطنة المملوك ونجاة الرقبة",
-    "key": "joemillerscomple00mill#123",
-    "title_fp": "فطنةالمملوكونجاةالرقبة"
+    "story_index": 124,
+    "title": "الأكول والجنرال",
+    "key": "joemillerscomple00mill#124",
+    "title_fp": "الأكولوالجنرال"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
