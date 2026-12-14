@@ -379,7 +379,8 @@
     "joemillerscomple00mill#121",
     "joemillerscomple00mill#122",
     "joemillerscomple00mill#123",
-    "joemillerscomple00mill#124"
+    "joemillerscomple00mill#124",
+    "joemillerscomple00mill#125"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -744,15 +745,16 @@
     "وعدالجنرالودهاءالسلطان",
     "الدرةوالفرنسيوالحمال",
     "فطنةالمملوكونجاةالرقبة",
-    "الأكولوالجنرال"
+    "الأكولوالجنرال",
+    "بديهةالصبيوطرائفالأشراف"
   ],
   "last_story": {
     "date": "2026-12-14",
     "identifier": "joemillerscomple00mill",
-    "story_index": 124,
-    "title": "الأكول والجنرال",
-    "key": "joemillerscomple00mill#124",
-    "title_fp": "الأكولوالجنرال"
+    "story_index": 125,
+    "title": "بديهة الصبي وطرائف الأشراف",
+    "key": "joemillerscomple00mill#125",
+    "title_fp": "بديهةالصبيوطرائفالأشراف"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
