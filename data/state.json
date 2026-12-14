@@ -380,7 +380,8 @@
     "joemillerscomple00mill#122",
     "joemillerscomple00mill#123",
     "joemillerscomple00mill#124",
-    "joemillerscomple00mill#125"
+    "joemillerscomple00mill#125",
+    "joemillerscomple00mill#126"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -746,15 +747,16 @@
     "الدرةوالفرنسيوالحمال",
     "فطنةالمملوكونجاةالرقبة",
     "الأكولوالجنرال",
-    "بديهةالصبيوطرائفالأشراف"
+    "بديهةالصبيوطرائفالأشراف",
+    "موسىالحلاقةوإبريقالجعة"
   ],
   "last_story": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "identifier": "joemillerscomple00mill",
-    "story_index": 125,
-    "title": "بديهة الصبي وطرائف الأشراف",
-    "key": "joemillerscomple00mill#125",
-    "title_fp": "بديهةالصبيوطرائفالأشراف"
+    "story_index": 126,
+    "title": "موسى الحلاقة وإبريق الجعة",
+    "key": "joemillerscomple00mill#126",
+    "title_fp": "موسىالحلاقةوإبريقالجعة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
