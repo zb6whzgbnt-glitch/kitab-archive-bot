@@ -383,7 +383,8 @@
     "joemillerscomple00mill#125",
     "joemillerscomple00mill#126",
     "joemillerscomple00mill#127",
-    "joemillerscomple00mill#128"
+    "joemillerscomple00mill#128",
+    "joemillerscomple00mill#129"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -752,15 +753,16 @@
     "بديهةالصبيوطرائفالأشراف",
     "موسىالحلاقةوإبريقالجعة",
     "القلنسوةالطموحة",
-    "حيلةالسيدةإدموندزوالمرسومالمفقود"
+    "حيلةالسيدةإدموندزوالمرسومالمفقود",
+    "محزمالبضائعوالقنينة"
   ],
   "last_story": {
     "date": "2026-12-15",
     "identifier": "joemillerscomple00mill",
-    "story_index": 128,
-    "title": "حيلة السيدة إدموندز والمرسوم المفقود",
-    "key": "joemillerscomple00mill#128",
-    "title_fp": "حيلةالسيدةإدموندزوالمرسومالمفقود"
+    "story_index": 129,
+    "title": "محزم البضائع والقنينة",
+    "key": "joemillerscomple00mill#129",
+    "title_fp": "محزمالبضائعوالقنينة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
