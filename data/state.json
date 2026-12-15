@@ -381,7 +381,8 @@
     "joemillerscomple00mill#123",
     "joemillerscomple00mill#124",
     "joemillerscomple00mill#125",
-    "joemillerscomple00mill#126"
+    "joemillerscomple00mill#126",
+    "joemillerscomple00mill#127"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -748,15 +749,16 @@
     "فطنةالمملوكونجاةالرقبة",
     "الأكولوالجنرال",
     "بديهةالصبيوطرائفالأشراف",
-    "موسىالحلاقةوإبريقالجعة"
+    "موسىالحلاقةوإبريقالجعة",
+    "القلنسوةالطموحة"
   ],
   "last_story": {
     "date": "2026-12-15",
     "identifier": "joemillerscomple00mill",
-    "story_index": 126,
-    "title": "موسى الحلاقة وإبريق الجعة",
-    "key": "joemillerscomple00mill#126",
-    "title_fp": "موسىالحلاقةوإبريقالجعة"
+    "story_index": 127,
+    "title": "القلنسوة الطموحة",
+    "key": "joemillerscomple00mill#127",
+    "title_fp": "القلنسوةالطموحة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
