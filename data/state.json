@@ -387,7 +387,8 @@
     "joemillerscomple00mill#129",
     "joemillerscomple00mill#130",
     "joemillerscomple00mill#131",
-    "joemillerscomple00mill#132"
+    "joemillerscomple00mill#132",
+    "joemillerscomple00mill#133"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -760,15 +761,16 @@
     "محزمالبضائعوالقنينة",
     "القرويوالصرافمعركةالفضول",
     "حكيمالمارستانوالصيادالمفرط",
-    "المزولةوالغبيالأيرلندي"
+    "المزولةوالغبيالأيرلندي",
+    "مفاخرةالعسكرومفرشالمحار"
   ],
   "last_story": {
     "date": "2026-12-16",
     "identifier": "joemillerscomple00mill",
-    "story_index": 132,
-    "title": "المزولة والغبي الأيرلندي",
-    "key": "joemillerscomple00mill#132",
-    "title_fp": "المزولةوالغبيالأيرلندي"
+    "story_index": 133,
+    "title": "مفاخرة العسكر ومفرش المحار",
+    "key": "joemillerscomple00mill#133",
+    "title_fp": "مفاخرةالعسكرومفرشالمحار"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
