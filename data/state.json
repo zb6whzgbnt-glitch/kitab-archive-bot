@@ -391,7 +391,8 @@
     "joemillerscomple00mill#133",
     "joemillerscomple00mill#134",
     "joemillerscomple00mill#135",
-    "joemillerscomple00mill#136"
+    "joemillerscomple00mill#136",
+    "joemillerscomple00mill#137"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -768,15 +769,16 @@
     "مفاخرةالعسكرومفرشالمحار",
     "خطبةالسكر",
     "لساناللوردوجرسالكنيسة",
-    "لسانأقطعمنسيف"
+    "لسانأقطعمنسيف",
+    "دلومنالسماء"
   ],
   "last_story": {
     "date": "2026-12-17",
     "identifier": "joemillerscomple00mill",
-    "story_index": 136,
-    "title": "لسانٌ أقطعُ من سيف",
-    "key": "joemillerscomple00mill#136",
-    "title_fp": "لسانأقطعمنسيف"
+    "story_index": 137,
+    "title": "دلوٌ من السماء",
+    "key": "joemillerscomple00mill#137",
+    "title_fp": "دلومنالسماء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
