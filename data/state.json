@@ -385,7 +385,8 @@
     "joemillerscomple00mill#127",
     "joemillerscomple00mill#128",
     "joemillerscomple00mill#129",
-    "joemillerscomple00mill#130"
+    "joemillerscomple00mill#130",
+    "joemillerscomple00mill#131"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -756,15 +757,16 @@
     "القلنسوةالطموحة",
     "حيلةالسيدةإدموندزوالمرسومالمفقود",
     "محزمالبضائعوالقنينة",
-    "القرويوالصرافمعركةالفضول"
+    "القرويوالصرافمعركةالفضول",
+    "حكيمالمارستانوالصيادالمفرط"
   ],
   "last_story": {
     "date": "2026-12-16",
     "identifier": "joemillerscomple00mill",
-    "story_index": 130,
-    "title": "القروي والصراف: معركة الفضول",
-    "key": "joemillerscomple00mill#130",
-    "title_fp": "القرويوالصرافمعركةالفضول"
+    "story_index": 131,
+    "title": "حكيم المارستان والصياد المفرط",
+    "key": "joemillerscomple00mill#131",
+    "title_fp": "حكيمالمارستانوالصيادالمفرط"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
