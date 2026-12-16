@@ -389,7 +389,8 @@
     "joemillerscomple00mill#131",
     "joemillerscomple00mill#132",
     "joemillerscomple00mill#133",
-    "joemillerscomple00mill#134"
+    "joemillerscomple00mill#134",
+    "joemillerscomple00mill#135"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -764,15 +765,16 @@
     "حكيمالمارستانوالصيادالمفرط",
     "المزولةوالغبيالأيرلندي",
     "مفاخرةالعسكرومفرشالمحار",
-    "خطبةالسكر"
+    "خطبةالسكر",
+    "لساناللوردوجرسالكنيسة"
   ],
   "last_story": {
     "date": "2026-12-16",
     "identifier": "joemillerscomple00mill",
-    "story_index": 134,
-    "title": "خطبة السكر",
-    "key": "joemillerscomple00mill#134",
-    "title_fp": "خطبةالسكر"
+    "story_index": 135,
+    "title": "لسان اللورد وجرس الكنيسة",
+    "key": "joemillerscomple00mill#135",
+    "title_fp": "لساناللوردوجرسالكنيسة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
