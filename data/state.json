@@ -390,7 +390,8 @@
     "joemillerscomple00mill#132",
     "joemillerscomple00mill#133",
     "joemillerscomple00mill#134",
-    "joemillerscomple00mill#135"
+    "joemillerscomple00mill#135",
+    "joemillerscomple00mill#136"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -766,15 +767,16 @@
     "المزولةوالغبيالأيرلندي",
     "مفاخرةالعسكرومفرشالمحار",
     "خطبةالسكر",
-    "لساناللوردوجرسالكنيسة"
+    "لساناللوردوجرسالكنيسة",
+    "لسانأقطعمنسيف"
   ],
   "last_story": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "identifier": "joemillerscomple00mill",
-    "story_index": 135,
-    "title": "لسان اللورد وجرس الكنيسة",
-    "key": "joemillerscomple00mill#135",
-    "title_fp": "لساناللوردوجرسالكنيسة"
+    "story_index": 136,
+    "title": "لسانٌ أقطعُ من سيف",
+    "key": "joemillerscomple00mill#136",
+    "title_fp": "لسانأقطعمنسيف"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
