@@ -388,7 +388,8 @@
     "joemillerscomple00mill#130",
     "joemillerscomple00mill#131",
     "joemillerscomple00mill#132",
-    "joemillerscomple00mill#133"
+    "joemillerscomple00mill#133",
+    "joemillerscomple00mill#134"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -762,15 +763,16 @@
     "القرويوالصرافمعركةالفضول",
     "حكيمالمارستانوالصيادالمفرط",
     "المزولةوالغبيالأيرلندي",
-    "مفاخرةالعسكرومفرشالمحار"
+    "مفاخرةالعسكرومفرشالمحار",
+    "خطبةالسكر"
   ],
   "last_story": {
     "date": "2026-12-16",
     "identifier": "joemillerscomple00mill",
-    "story_index": 133,
-    "title": "مفاخرة العسكر ومفرش المحار",
-    "key": "joemillerscomple00mill#133",
-    "title_fp": "مفاخرةالعسكرومفرشالمحار"
+    "story_index": 134,
+    "title": "خطبة السكر",
+    "key": "joemillerscomple00mill#134",
+    "title_fp": "خطبةالسكر"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
