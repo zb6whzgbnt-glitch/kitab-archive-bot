@@ -395,7 +395,8 @@
     "joemillerscomple00mill#137",
     "joemillerscomple00mill#138",
     "joemillerscomple00mill#139",
-    "joemillerscomple00mill#140"
+    "joemillerscomple00mill#140",
+    "joemillerscomple00mill#141"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -776,15 +777,16 @@
     "دلومنالسماء",
     "قردوكمان",
     "حيلةالأديبوجنازةالدنانير",
-    "الناخبالملهوفوجابيالضرائب"
+    "الناخبالملهوفوجابيالضرائب",
+    "ريشةوصمم"
   ],
   "last_story": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "identifier": "joemillerscomple00mill",
-    "story_index": 140,
-    "title": "الناخب الملهوف وجابي الضرائب",
-    "key": "joemillerscomple00mill#140",
-    "title_fp": "الناخبالملهوفوجابيالضرائب"
+    "story_index": 141,
+    "title": "ريشة وصمم",
+    "key": "joemillerscomple00mill#141",
+    "title_fp": "ريشةوصمم"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
