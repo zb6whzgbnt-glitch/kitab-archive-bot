@@ -392,7 +392,8 @@
     "joemillerscomple00mill#134",
     "joemillerscomple00mill#135",
     "joemillerscomple00mill#136",
-    "joemillerscomple00mill#137"
+    "joemillerscomple00mill#137",
+    "joemillerscomple00mill#138"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -770,15 +771,16 @@
     "خطبةالسكر",
     "لساناللوردوجرسالكنيسة",
     "لسانأقطعمنسيف",
-    "دلومنالسماء"
+    "دلومنالسماء",
+    "قردوكمان"
   ],
   "last_story": {
     "date": "2026-12-17",
     "identifier": "joemillerscomple00mill",
-    "story_index": 137,
-    "title": "دلوٌ من السماء",
-    "key": "joemillerscomple00mill#137",
-    "title_fp": "دلومنالسماء"
+    "story_index": 138,
+    "title": "قرد وكمان",
+    "key": "joemillerscomple00mill#138",
+    "title_fp": "قردوكمان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
