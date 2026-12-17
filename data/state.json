@@ -393,7 +393,8 @@
     "joemillerscomple00mill#135",
     "joemillerscomple00mill#136",
     "joemillerscomple00mill#137",
-    "joemillerscomple00mill#138"
+    "joemillerscomple00mill#138",
+    "joemillerscomple00mill#139"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -772,15 +773,16 @@
     "لساناللوردوجرسالكنيسة",
     "لسانأقطعمنسيف",
     "دلومنالسماء",
-    "قردوكمان"
+    "قردوكمان",
+    "حيلةالأديبوجنازةالدنانير"
   ],
   "last_story": {
     "date": "2026-12-17",
     "identifier": "joemillerscomple00mill",
-    "story_index": 138,
-    "title": "قرد وكمان",
-    "key": "joemillerscomple00mill#138",
-    "title_fp": "قردوكمان"
+    "story_index": 139,
+    "title": "حيلة الأديب وجنازة الدنانير",
+    "key": "joemillerscomple00mill#139",
+    "title_fp": "حيلةالأديبوجنازةالدنانير"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
