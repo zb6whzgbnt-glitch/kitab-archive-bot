@@ -399,7 +399,8 @@
     "joemillerscomple00mill#141",
     "joemillerscomple00mill#142",
     "joemillerscomple00mill#143",
-    "joemillerscomple00mill#144"
+    "joemillerscomple00mill#144",
+    "joemillerscomple00mill#145"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -784,15 +785,16 @@
     "ريشةوصمم",
     "حيلةالضابطوالقسيس",
     "خبلالجنديفيمجلسالأسقف",
-    "حيلةالصبيالنبيه"
+    "حيلةالصبيالنبيه",
+    "زواجبالوكالة"
   ],
   "last_story": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "identifier": "joemillerscomple00mill",
-    "story_index": 144,
-    "title": "حيلة الصبي النبيه",
-    "key": "joemillerscomple00mill#144",
-    "title_fp": "حيلةالصبيالنبيه"
+    "story_index": 145,
+    "title": "زواج بالوكالة",
+    "key": "joemillerscomple00mill#145",
+    "title_fp": "زواجبالوكالة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
