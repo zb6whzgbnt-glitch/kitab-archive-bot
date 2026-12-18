@@ -397,7 +397,8 @@
     "joemillerscomple00mill#139",
     "joemillerscomple00mill#140",
     "joemillerscomple00mill#141",
-    "joemillerscomple00mill#142"
+    "joemillerscomple00mill#142",
+    "joemillerscomple00mill#143"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -780,15 +781,16 @@
     "حيلةالأديبوجنازةالدنانير",
     "الناخبالملهوفوجابيالضرائب",
     "ريشةوصمم",
-    "حيلةالضابطوالقسيس"
+    "حيلةالضابطوالقسيس",
+    "خبلالجنديفيمجلسالأسقف"
   ],
   "last_story": {
     "date": "2026-12-18",
     "identifier": "joemillerscomple00mill",
-    "story_index": 142,
-    "title": "حيلة الضابط والقسيس",
-    "key": "joemillerscomple00mill#142",
-    "title_fp": "حيلةالضابطوالقسيس"
+    "story_index": 143,
+    "title": "خبل الجندي في مجلس الأسقف",
+    "key": "joemillerscomple00mill#143",
+    "title_fp": "خبلالجنديفيمجلسالأسقف"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
