@@ -400,7 +400,8 @@
     "joemillerscomple00mill#142",
     "joemillerscomple00mill#143",
     "joemillerscomple00mill#144",
-    "joemillerscomple00mill#145"
+    "joemillerscomple00mill#145",
+    "joemillerscomple00mill#146"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -786,15 +787,16 @@
     "حيلةالضابطوالقسيس",
     "خبلالجنديفيمجلسالأسقف",
     "حيلةالصبيالنبيه",
-    "زواجبالوكالة"
+    "زواجبالوكالة",
+    "نذرالدكتورجونسون"
   ],
   "last_story": {
     "date": "2026-12-19",
     "identifier": "joemillerscomple00mill",
-    "story_index": 145,
-    "title": "زواج بالوكالة",
-    "key": "joemillerscomple00mill#145",
-    "title_fp": "زواجبالوكالة"
+    "story_index": 146,
+    "title": "نذر الدكتور جونسون",
+    "key": "joemillerscomple00mill#146",
+    "title_fp": "نذرالدكتورجونسون"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
