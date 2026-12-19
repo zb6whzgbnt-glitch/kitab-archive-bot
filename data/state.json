@@ -402,7 +402,8 @@
     "joemillerscomple00mill#144",
     "joemillerscomple00mill#145",
     "joemillerscomple00mill#146",
-    "thehundredmerrytalesorsh#2"
+    "thehundredmerrytalesorsh#2",
+    "thehundredmerrytalesorsh#3"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -790,15 +791,16 @@
     "حيلةالصبيالنبيه",
     "زواجبالوكالة",
     "نذرالدكتورجونسون",
-    "ضربةالحجر"
+    "ضربةالحجر",
+    "صرةالذهبوالقاضيالحكيم"
   ],
   "last_story": {
     "date": "2026-12-19",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 2,
-    "title": "ضربة الحجر",
-    "key": "thehundredmerrytalesorsh#2",
-    "title_fp": "ضربةالحجر"
+    "story_index": 3,
+    "title": "صرة الذهب والقاضي الحكيم",
+    "key": "thehundredmerrytalesorsh#3",
+    "title_fp": "صرةالذهبوالقاضيالحكيم"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
