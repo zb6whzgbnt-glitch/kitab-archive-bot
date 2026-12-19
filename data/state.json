@@ -401,7 +401,8 @@
     "joemillerscomple00mill#143",
     "joemillerscomple00mill#144",
     "joemillerscomple00mill#145",
-    "joemillerscomple00mill#146"
+    "joemillerscomple00mill#146",
+    "thehundredmerrytalesorsh#2"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -788,15 +789,16 @@
     "خبلالجنديفيمجلسالأسقف",
     "حيلةالصبيالنبيه",
     "زواجبالوكالة",
-    "نذرالدكتورجونسون"
+    "نذرالدكتورجونسون",
+    "ضربةالحجر"
   ],
   "last_story": {
     "date": "2026-12-19",
-    "identifier": "joemillerscomple00mill",
-    "story_index": 146,
-    "title": "نذر الدكتور جونسون",
-    "key": "joemillerscomple00mill#146",
-    "title_fp": "نذرالدكتورجونسون"
+    "identifier": "thehundredmerrytalesorsh",
+    "story_index": 2,
+    "title": "ضربة الحجر",
+    "key": "thehundredmerrytalesorsh#2",
+    "title_fp": "ضربةالحجر"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
@@ -815,7 +817,8 @@
     "jestbookchoicest00lemo",
     "joemillerscomple00mill",
     "hundredmerrytale00hazl",
-    "cu31924013155068"
+    "cu31924013155068",
+    "thehundredmerrytalesorsh"
   ],
   "used_english": [
     "treasureisland00stevrich",
