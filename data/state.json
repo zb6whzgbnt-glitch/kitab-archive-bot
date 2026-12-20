@@ -404,7 +404,8 @@
     "joemillerscomple00mill#146",
     "thehundredmerrytalesorsh#2",
     "thehundredmerrytalesorsh#3",
-    "thehundredmerrytalesorsh#4"
+    "thehundredmerrytalesorsh#4",
+    "thehundredmerrytalesorsh#6"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -794,15 +795,16 @@
     "نذرالدكتورجونسون",
     "ضربةالحجر",
     "صرةالذهبوالقاضيالحكيم",
-    "خاتمالشيطان"
+    "خاتمالشيطان",
+    "الحالمبالكنزوالغطيط"
   ],
   "last_story": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 4,
-    "title": "خاتم الشيطان",
-    "key": "thehundredmerrytalesorsh#4",
-    "title_fp": "خاتمالشيطان"
+    "story_index": 6,
+    "title": "الحالم بالكنز والغطيط",
+    "key": "thehundredmerrytalesorsh#6",
+    "title_fp": "الحالمبالكنزوالغطيط"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
