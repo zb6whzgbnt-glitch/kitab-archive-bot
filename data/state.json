@@ -406,7 +406,8 @@
     "thehundredmerrytalesorsh#3",
     "thehundredmerrytalesorsh#4",
     "thehundredmerrytalesorsh#6",
-    "thehundredmerrytalesorsh#7"
+    "thehundredmerrytalesorsh#7",
+    "thehundredmerrytalesorsh#8"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -798,15 +799,16 @@
     "صرةالذهبوالقاضيالحكيم",
     "خاتمالشيطان",
     "الحالمبالكنزوالغطيط",
-    "رهانالضرطة"
+    "رهانالضرطة",
+    "فضيحةتحتالمسوح"
   ],
   "last_story": {
     "date": "2026-12-20",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 7,
-    "title": "رهان الضرطة",
-    "key": "thehundredmerrytalesorsh#7",
-    "title_fp": "رهانالضرطة"
+    "story_index": 8,
+    "title": "فضيحة تحت المسوح",
+    "key": "thehundredmerrytalesorsh#8",
+    "title_fp": "فضيحةتحتالمسوح"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
