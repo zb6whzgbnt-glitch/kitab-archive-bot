@@ -405,7 +405,8 @@
     "thehundredmerrytalesorsh#2",
     "thehundredmerrytalesorsh#3",
     "thehundredmerrytalesorsh#4",
-    "thehundredmerrytalesorsh#6"
+    "thehundredmerrytalesorsh#6",
+    "thehundredmerrytalesorsh#7"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -796,15 +797,16 @@
     "ضربةالحجر",
     "صرةالذهبوالقاضيالحكيم",
     "خاتمالشيطان",
-    "الحالمبالكنزوالغطيط"
+    "الحالمبالكنزوالغطيط",
+    "رهانالضرطة"
   ],
   "last_story": {
     "date": "2026-12-20",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 6,
-    "title": "الحالم بالكنز والغطيط",
-    "key": "thehundredmerrytalesorsh#6",
-    "title_fp": "الحالمبالكنزوالغطيط"
+    "story_index": 7,
+    "title": "رهان الضرطة",
+    "key": "thehundredmerrytalesorsh#7",
+    "title_fp": "رهانالضرطة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
