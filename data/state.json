@@ -411,7 +411,8 @@
     "thehundredmerrytalesorsh#9",
     "thehundredmerrytalesorsh#10",
     "thehundredmerrytalesorsh#11",
-    "thehundredmerrytalesorsh#12"
+    "thehundredmerrytalesorsh#12",
+    "thehundredmerrytalesorsh#13"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -808,15 +809,16 @@
     "نعاقالشاةوحيلةالمدين",
     "الميتالذيأذلالطبيب",
     "دهاءتوربينوقاضيالبخل",
-    "نينياكاوالموتالمزعوم"
+    "نينياكاوالموتالمزعوم",
+    "مكنسةالذهب"
   ],
   "last_story": {
     "date": "2026-12-22",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 12,
-    "title": "نينياكا والموت المزعوم",
-    "key": "thehundredmerrytalesorsh#12",
-    "title_fp": "نينياكاوالموتالمزعوم"
+    "story_index": 13,
+    "title": "مكنسة الذهب",
+    "key": "thehundredmerrytalesorsh#13",
+    "title_fp": "مكنسةالذهب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
