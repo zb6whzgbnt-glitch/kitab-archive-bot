@@ -409,7 +409,8 @@
     "thehundredmerrytalesorsh#7",
     "thehundredmerrytalesorsh#8",
     "thehundredmerrytalesorsh#9",
-    "thehundredmerrytalesorsh#10"
+    "thehundredmerrytalesorsh#10",
+    "thehundredmerrytalesorsh#11"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -804,15 +805,16 @@
     "رهانالضرطة",
     "فضيحةتحتالمسوح",
     "نعاقالشاةوحيلةالمدين",
-    "الميتالذيأذلالطبيب"
+    "الميتالذيأذلالطبيب",
+    "دهاءتوربينوقاضيالبخل"
   ],
   "last_story": {
     "date": "2026-12-21",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 10,
-    "title": "الميت الذي أذل الطبيب",
-    "key": "thehundredmerrytalesorsh#10",
-    "title_fp": "الميتالذيأذلالطبيب"
+    "story_index": 11,
+    "title": "دهاء توربين وقاضي البخل",
+    "key": "thehundredmerrytalesorsh#11",
+    "title_fp": "دهاءتوربينوقاضيالبخل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
