@@ -418,7 +418,8 @@
     "thehundredmerrytalesorsh#16",
     "thehundredmerrytalesorsh#17",
     "thehundredmerrytalesorsh#18",
-    "thehundredmerrytalesorsh#19"
+    "thehundredmerrytalesorsh#19",
+    "picturebookofmer00londiala#1"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -822,15 +823,16 @@
     "skippedshortnatlongeafterthislordesseruauntestokehymandhangedhe",
     "بلادةأولين",
     "سراويلالقديسالمزيفة",
-    "حيلةالشاعروردالنبيل"
+    "حيلةالشاعروردالنبيل",
+    "تلالعياروخليةالنحل"
   ],
   "last_story": {
-    "date": "2026-12-22",
-    "identifier": "thehundredmerrytalesorsh",
-    "story_index": 19,
-    "title": "حيلة الشاعر ورد النبيل",
-    "key": "thehundredmerrytalesorsh#19",
-    "title_fp": "حيلةالشاعروردالنبيل"
+    "date": "2026-12-23",
+    "identifier": "picturebookofmer00londiala",
+    "story_index": 1,
+    "title": "تل العيار وخلية النحل",
+    "key": "picturebookofmer00londiala#1",
+    "title_fp": "تلالعياروخليةالنحل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
@@ -850,7 +852,8 @@
     "joemillerscomple00mill",
     "hundredmerrytale00hazl",
     "cu31924013155068",
-    "thehundredmerrytalesorsh"
+    "thehundredmerrytalesorsh",
+    "picturebookofmer00londiala"
   ],
   "used_english": [
     "treasureisland00stevrich",
