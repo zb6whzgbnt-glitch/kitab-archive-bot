@@ -417,7 +417,8 @@
     "thehundredmerrytalesorsh#15",
     "thehundredmerrytalesorsh#16",
     "thehundredmerrytalesorsh#17",
-    "thehundredmerrytalesorsh#18"
+    "thehundredmerrytalesorsh#18",
+    "thehundredmerrytalesorsh#19"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -820,15 +821,16 @@
     "skippedshort77sentasambassadourforhiscontreyanonthemynstrelsofth",
     "skippedshortnatlongeafterthislordesseruauntestokehymandhangedhe",
     "بلادةأولين",
-    "سراويلالقديسالمزيفة"
+    "سراويلالقديسالمزيفة",
+    "حيلةالشاعروردالنبيل"
   ],
   "last_story": {
     "date": "2026-12-22",
     "identifier": "thehundredmerrytalesorsh",
-    "story_index": 18,
-    "title": "سراويل القديس المزيفة",
-    "key": "thehundredmerrytalesorsh#18",
-    "title_fp": "سراويلالقديسالمزيفة"
+    "story_index": 19,
+    "title": "حيلة الشاعر ورد النبيل",
+    "key": "thehundredmerrytalesorsh#19",
+    "title_fp": "حيلةالشاعروردالنبيل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
