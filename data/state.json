@@ -419,7 +419,8 @@
     "thehundredmerrytalesorsh#17",
     "thehundredmerrytalesorsh#18",
     "thehundredmerrytalesorsh#19",
-    "picturebookofmer00londiala#1"
+    "picturebookofmer00londiala#1",
+    "picturebookofmer00londiala#2"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -824,15 +825,16 @@
     "بلادةأولين",
     "سراويلالقديسالمزيفة",
     "حيلةالشاعروردالنبيل",
-    "تلالعياروخليةالنحل"
+    "تلالعياروخليةالنحل",
+    "حيلأولجلاسالجريئة"
   ],
   "last_story": {
     "date": "2026-12-23",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 1,
-    "title": "تل العيار وخلية النحل",
-    "key": "picturebookofmer00londiala#1",
-    "title_fp": "تلالعياروخليةالنحل"
+    "story_index": 2,
+    "title": "حيل أولجلاس الجريئة",
+    "key": "picturebookofmer00londiala#2",
+    "title_fp": "حيلأولجلاسالجريئة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
