@@ -420,7 +420,8 @@
     "thehundredmerrytalesorsh#18",
     "thehundredmerrytalesorsh#19",
     "picturebookofmer00londiala#1",
-    "picturebookofmer00londiala#2"
+    "picturebookofmer00londiala#2",
+    "picturebookofmer00londiala#3"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -826,15 +827,16 @@
     "سراويلالقديسالمزيفة",
     "حيلةالشاعروردالنبيل",
     "تلالعياروخليةالنحل",
-    "حيلأولجلاسالجريئة"
+    "حيلأولجلاسالجريئة",
+    "اللوحةالوهمية"
   ],
   "last_story": {
     "date": "2026-12-23",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 2,
-    "title": "حيل أولجلاس الجريئة",
-    "key": "picturebookofmer00londiala#2",
-    "title_fp": "حيلأولجلاسالجريئة"
+    "story_index": 3,
+    "title": "اللوحة الوهمية",
+    "key": "picturebookofmer00londiala#3",
+    "title_fp": "اللوحةالوهمية"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
