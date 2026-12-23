@@ -422,7 +422,8 @@
     "picturebookofmer00londiala#1",
     "picturebookofmer00londiala#2",
     "picturebookofmer00londiala#3",
-    "picturebookofmer00londiala#4"
+    "picturebookofmer00londiala#4",
+    "picturebookofmer00londiala#5"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -830,15 +831,16 @@
     "تلالعياروخليةالنحل",
     "حيلأولجلاسالجريئة",
     "اللوحةالوهمية",
-    "حيلأولغلاسمنتعليمالحميرإلىخداعالحراس"
+    "حيلأولغلاسمنتعليمالحميرإلىخداعالحراس",
+    "حيلأولغلاسوطرائفه"
   ],
   "last_story": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 4,
-    "title": "حيل أولغلاس: من تعليم الحمير إلى خداع الحراس",
-    "key": "picturebookofmer00londiala#4",
-    "title_fp": "حيلأولغلاسمنتعليمالحميرإلىخداعالحراس"
+    "story_index": 5,
+    "title": "حيل أولغلاس وطرائفه",
+    "key": "picturebookofmer00londiala#5",
+    "title_fp": "حيلأولغلاسوطرائفه"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
