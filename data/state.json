@@ -424,7 +424,8 @@
     "picturebookofmer00londiala#3",
     "picturebookofmer00londiala#4",
     "picturebookofmer00londiala#5",
-    "picturebookofmer00londiala#6"
+    "picturebookofmer00londiala#6",
+    "picturebookofmer00londiala#7"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -834,15 +835,16 @@
     "اللوحةالوهمية",
     "حيلأولغلاسمنتعليمالحميرإلىخداعالحراس",
     "حيلأولغلاسوطرائفه",
-    "حيلةأولجلاسوفرسالقس"
+    "حيلةأولجلاسوفرسالقس",
+    "انتقامالشاطرأولشبيغل"
   ],
   "last_story": {
     "date": "2026-12-24",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 6,
-    "title": "حيلة أولجلاس وفرس القس",
-    "key": "picturebookofmer00londiala#6",
-    "title_fp": "حيلةأولجلاسوفرسالقس"
+    "story_index": 7,
+    "title": "انتقام الشاطر أولشبيغل",
+    "key": "picturebookofmer00londiala#7",
+    "title_fp": "انتقامالشاطرأولشبيغل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
