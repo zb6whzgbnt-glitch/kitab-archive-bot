@@ -426,7 +426,8 @@
     "picturebookofmer00londiala#5",
     "picturebookofmer00londiala#6",
     "picturebookofmer00londiala#7",
-    "picturebookofmer00londiala#8"
+    "picturebookofmer00londiala#8",
+    "picturebookofmer00londiala#9"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -838,15 +839,16 @@
     "حيلأولغلاسوطرائفه",
     "حيلةأولجلاسوفرسالقس",
     "انتقامالشاطرأولشبيغل",
-    "حيلأولسبغلونوادرهمعالخياطينوالحدادوالتاجر"
+    "حيلأولسبغلونوادرهمعالخياطينوالحدادوالتاجر",
+    "ذيلالحصانالماكر"
   ],
   "last_story": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 8,
-    "title": "حيل أولسبغل ونوادره مع الخياطين والحداد والتاجر",
-    "key": "picturebookofmer00londiala#8",
-    "title_fp": "حيلأولسبغلونوادرهمعالخياطينوالحدادوالتاجر"
+    "story_index": 9,
+    "title": "ذيل الحصان الماكر",
+    "key": "picturebookofmer00londiala#9",
+    "title_fp": "ذيلالحصانالماكر"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
