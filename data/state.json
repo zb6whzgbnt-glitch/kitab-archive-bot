@@ -429,7 +429,8 @@
     "picturebookofmer00londiala#8",
     "picturebookofmer00londiala#9",
     "picturebookofmer00londiala#10",
-    "picturebookofmer00londiala#11"
+    "picturebookofmer00londiala#11",
+    "picturebookofmer00londiala#12"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -844,15 +845,16 @@
     "حيلأولسبغلونوادرهمعالخياطينوالحدادوالتاجر",
     "ذيلالحصانالماكر",
     "أبوالعجبونوادرهالعجيبة",
-    "الذئبالمجمدودرسالتواضع"
+    "الذئبالمجمدودرسالتواضع",
+    "وفاءالأصدقاءوالحجرالعجيب"
   ],
   "last_story": {
     "date": "2026-12-25",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 11,
-    "title": "الذئب المجمد ودرس التواضع",
-    "key": "picturebookofmer00londiala#11",
-    "title_fp": "الذئبالمجمدودرسالتواضع"
+    "story_index": 12,
+    "title": "وفاء الأصدقاء والحجر العجيب",
+    "key": "picturebookofmer00londiala#12",
+    "title_fp": "وفاءالأصدقاءوالحجرالعجيب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
