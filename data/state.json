@@ -427,7 +427,8 @@
     "picturebookofmer00londiala#6",
     "picturebookofmer00londiala#7",
     "picturebookofmer00londiala#8",
-    "picturebookofmer00londiala#9"
+    "picturebookofmer00londiala#9",
+    "picturebookofmer00londiala#10"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -840,15 +841,16 @@
     "حيلةأولجلاسوفرسالقس",
     "انتقامالشاطرأولشبيغل",
     "حيلأولسبغلونوادرهمعالخياطينوالحدادوالتاجر",
-    "ذيلالحصانالماكر"
+    "ذيلالحصانالماكر",
+    "أبوالعجبونوادرهالعجيبة"
   ],
   "last_story": {
     "date": "2026-12-25",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 9,
-    "title": "ذيل الحصان الماكر",
-    "key": "picturebookofmer00londiala#9",
-    "title_fp": "ذيلالحصانالماكر"
+    "story_index": 10,
+    "title": "أبو العجب ونوادره العجيبة",
+    "key": "picturebookofmer00londiala#10",
+    "title_fp": "أبوالعجبونوادرهالعجيبة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
