@@ -434,7 +434,8 @@
     "picturebookofmer00londiala#13",
     "picturebookofmer00londiala#14",
     "picturebookofmer00londiala#15",
-    "picturebookofmer00londiala#16"
+    "picturebookofmer00londiala#16",
+    "picturebookofmer00londiala#17"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -854,15 +855,16 @@
     "كنزتيمالضائع",
     "القزمانالسحريان",
     "الكمانالسحريوانتقامالفلاح",
-    "كمانالقرويالسحري"
+    "كمانالقرويالسحري",
+    "الساعةالتيبعثتمنالموت"
   ],
   "last_story": {
     "date": "2026-12-26",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 16,
-    "title": "كمان القروي السحري",
-    "key": "picturebookofmer00londiala#16",
-    "title_fp": "كمانالقرويالسحري"
+    "story_index": 17,
+    "title": "الساعة التي بعثت من الموت",
+    "key": "picturebookofmer00londiala#17",
+    "title_fp": "الساعةالتيبعثتمنالموت"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
