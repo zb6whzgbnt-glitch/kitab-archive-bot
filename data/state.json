@@ -432,7 +432,8 @@
     "picturebookofmer00londiala#11",
     "picturebookofmer00londiala#12",
     "picturebookofmer00londiala#13",
-    "picturebookofmer00londiala#14"
+    "picturebookofmer00londiala#14",
+    "picturebookofmer00londiala#15"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -850,15 +851,16 @@
     "الذئبالمجمدودرسالتواضع",
     "وفاءالأصدقاءوالحجرالعجيب",
     "كنزتيمالضائع",
-    "القزمانالسحريان"
+    "القزمانالسحريان",
+    "الكمانالسحريوانتقامالفلاح"
   ],
   "last_story": {
     "date": "2026-12-26",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 14,
-    "title": "القزمان السحريان",
-    "key": "picturebookofmer00londiala#14",
-    "title_fp": "القزمانالسحريان"
+    "story_index": 15,
+    "title": "الكمان السحري وانتقام الفلاح",
+    "key": "picturebookofmer00londiala#15",
+    "title_fp": "الكمانالسحريوانتقامالفلاح"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
