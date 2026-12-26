@@ -431,7 +431,8 @@
     "picturebookofmer00londiala#10",
     "picturebookofmer00londiala#11",
     "picturebookofmer00londiala#12",
-    "picturebookofmer00londiala#13"
+    "picturebookofmer00londiala#13",
+    "picturebookofmer00londiala#14"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -848,15 +849,16 @@
     "أبوالعجبونوادرهالعجيبة",
     "الذئبالمجمدودرسالتواضع",
     "وفاءالأصدقاءوالحجرالعجيب",
-    "كنزتيمالضائع"
+    "كنزتيمالضائع",
+    "القزمانالسحريان"
   ],
   "last_story": {
     "date": "2026-12-26",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 13,
-    "title": "كنز تيم الضائع",
-    "key": "picturebookofmer00londiala#13",
-    "title_fp": "كنزتيمالضائع"
+    "story_index": 14,
+    "title": "القزمان السحريان",
+    "key": "picturebookofmer00londiala#14",
+    "title_fp": "القزمانالسحريان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
