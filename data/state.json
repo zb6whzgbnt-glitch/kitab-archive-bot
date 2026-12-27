@@ -436,7 +436,8 @@
     "picturebookofmer00londiala#15",
     "picturebookofmer00londiala#16",
     "picturebookofmer00londiala#17",
-    "picturebookofmer00londiala#18"
+    "picturebookofmer00londiala#18",
+    "picturebookofmer00londiala#19"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -858,15 +859,16 @@
     "الكمانالسحريوانتقامالفلاح",
     "كمانالقرويالسحري",
     "الساعةالتيبعثتمنالموت",
-    "فيتلتتوتودهاءالأرملة"
+    "فيتلتتوتودهاءالأرملة",
+    "الرغيفالهارب"
   ],
   "last_story": {
     "date": "2026-12-27",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 18,
-    "title": "فيتلتتوت ودهاء الأرملة",
-    "key": "picturebookofmer00londiala#18",
-    "title_fp": "فيتلتتوتودهاءالأرملة"
+    "story_index": 19,
+    "title": "الرغيف الهارب",
+    "key": "picturebookofmer00londiala#19",
+    "title_fp": "الرغيفالهارب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
