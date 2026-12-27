@@ -435,7 +435,8 @@
     "picturebookofmer00londiala#14",
     "picturebookofmer00londiala#15",
     "picturebookofmer00londiala#16",
-    "picturebookofmer00londiala#17"
+    "picturebookofmer00londiala#17",
+    "picturebookofmer00londiala#18"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -856,15 +857,16 @@
     "القزمانالسحريان",
     "الكمانالسحريوانتقامالفلاح",
     "كمانالقرويالسحري",
-    "الساعةالتيبعثتمنالموت"
+    "الساعةالتيبعثتمنالموت",
+    "فيتلتتوتودهاءالأرملة"
   ],
   "last_story": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 17,
-    "title": "الساعة التي بعثت من الموت",
-    "key": "picturebookofmer00londiala#17",
-    "title_fp": "الساعةالتيبعثتمنالموت"
+    "story_index": 18,
+    "title": "فيتلتتوت ودهاء الأرملة",
+    "key": "picturebookofmer00londiala#18",
+    "title_fp": "فيتلتتوتودهاءالأرملة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
