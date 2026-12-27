@@ -438,7 +438,8 @@
     "picturebookofmer00londiala#17",
     "picturebookofmer00londiala#18",
     "picturebookofmer00londiala#19",
-    "picturebookofmer00londiala#21"
+    "picturebookofmer00londiala#21",
+    "picturebookofmer00londiala#22"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -862,15 +863,16 @@
     "الساعةالتيبعثتمنالموت",
     "فيتلتتوتودهاءالأرملة",
     "الرغيفالهارب",
-    "الأسقفواللصالماكر"
+    "الأسقفواللصالماكر",
+    "الكمانالحزين"
   ],
   "last_story": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 21,
-    "title": "الأسقف واللص الماكر",
-    "key": "picturebookofmer00londiala#21",
-    "title_fp": "الأسقفواللصالماكر"
+    "story_index": 22,
+    "title": "الكمان الحزين",
+    "key": "picturebookofmer00londiala#22",
+    "title_fp": "الكمانالحزين"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
