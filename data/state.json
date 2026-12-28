@@ -441,7 +441,8 @@
     "picturebookofmer00londiala#21",
     "picturebookofmer00londiala#22",
     "picturebookofmer00londiala#23",
-    "picturebookofmer00londiala#24"
+    "picturebookofmer00londiala#24",
+    "picturebookofmer00londiala#25"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -868,15 +869,16 @@
     "الأسقفواللصالماكر",
     "الكمانالحزين",
     "كمانجاكيالسحري",
-    "جاكيوكمانهورقصةالجنيات"
+    "جاكيوكمانهورقصةالجنيات",
+    "لحنالحياة"
   ],
   "last_story": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 24,
-    "title": "جاكي وكمانه ورقصة الجنيات",
-    "key": "picturebookofmer00londiala#24",
-    "title_fp": "جاكيوكمانهورقصةالجنيات"
+    "story_index": 25,
+    "title": "لحن الحياة",
+    "key": "picturebookofmer00londiala#25",
+    "title_fp": "لحنالحياة"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
