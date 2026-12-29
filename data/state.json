@@ -443,7 +443,8 @@
     "picturebookofmer00londiala#23",
     "picturebookofmer00londiala#24",
     "picturebookofmer00londiala#25",
-    "picturebookofmer00londiala#26"
+    "picturebookofmer00londiala#26",
+    "picturebookofmer00londiala#27"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -872,15 +873,16 @@
     "كمانجاكيالسحري",
     "جاكيوكمانهورقصةالجنيات",
     "لحنالحياة",
-    "نغماتالشفاء"
+    "نغماتالشفاء",
+    "بوتينالمشنوق"
   ],
   "last_story": {
     "date": "2026-12-29",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 26,
-    "title": "نغمات الشفاء",
-    "key": "picturebookofmer00londiala#26",
-    "title_fp": "نغماتالشفاء"
+    "story_index": 27,
+    "title": "بوتين المشنوق",
+    "key": "picturebookofmer00londiala#27",
+    "title_fp": "بوتينالمشنوق"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
