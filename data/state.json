@@ -446,7 +446,8 @@
     "picturebookofmer00londiala#26",
     "picturebookofmer00londiala#27",
     "picturebookofmer00londiala#28",
-    "picturebookofmer00londiala#30"
+    "picturebookofmer00londiala#30",
+    "picturebookofmer00londiala#32"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -878,15 +879,16 @@
     "نغماتالشفاء",
     "بوتينالمشنوق",
     "كيتيالآكلة",
-    "جسرالعقلاءوالطحينالضائع"
+    "جسرالعقلاءوالطحينالضائع",
+    "صيادوجوثاموالسمكةالوهمية"
   ],
   "last_story": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 30,
-    "title": "جسر العقلاء والطحين الضائع",
-    "key": "picturebookofmer00londiala#30",
-    "title_fp": "جسرالعقلاءوالطحينالضائع"
+    "story_index": 32,
+    "title": "صيادو جوثام والسمكة الوهمية",
+    "key": "picturebookofmer00londiala#32",
+    "title_fp": "صيادوجوثاموالسمكةالوهمية"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
