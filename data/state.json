@@ -442,7 +442,8 @@
     "picturebookofmer00londiala#22",
     "picturebookofmer00londiala#23",
     "picturebookofmer00londiala#24",
-    "picturebookofmer00londiala#25"
+    "picturebookofmer00londiala#25",
+    "picturebookofmer00londiala#26"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -870,15 +871,16 @@
     "الكمانالحزين",
     "كمانجاكيالسحري",
     "جاكيوكمانهورقصةالجنيات",
-    "لحنالحياة"
+    "لحنالحياة",
+    "نغماتالشفاء"
   ],
   "last_story": {
     "date": "2026-12-29",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 25,
-    "title": "لحن الحياة",
-    "key": "picturebookofmer00londiala#25",
-    "title_fp": "لحنالحياة"
+    "story_index": 26,
+    "title": "نغمات الشفاء",
+    "key": "picturebookofmer00londiala#26",
+    "title_fp": "نغماتالشفاء"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
