@@ -445,7 +445,8 @@
     "picturebookofmer00londiala#25",
     "picturebookofmer00londiala#26",
     "picturebookofmer00londiala#27",
-    "picturebookofmer00londiala#28"
+    "picturebookofmer00londiala#28",
+    "picturebookofmer00londiala#30"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -876,15 +877,16 @@
     "لحنالحياة",
     "نغماتالشفاء",
     "بوتينالمشنوق",
-    "كيتيالآكلة"
+    "كيتيالآكلة",
+    "جسرالعقلاءوالطحينالضائع"
   ],
   "last_story": {
     "date": "2026-12-29",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 28,
-    "title": "كيتي الآكلة",
-    "key": "picturebookofmer00londiala#28",
-    "title_fp": "كيتيالآكلة"
+    "story_index": 30,
+    "title": "جسر العقلاء والطحين الضائع",
+    "key": "picturebookofmer00londiala#30",
+    "title_fp": "جسرالعقلاءوالطحينالضائع"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
