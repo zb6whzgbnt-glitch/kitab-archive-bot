@@ -448,7 +448,8 @@
     "picturebookofmer00londiala#28",
     "picturebookofmer00londiala#30",
     "picturebookofmer00londiala#32",
-    "picturebookofmer00londiala#33"
+    "picturebookofmer00londiala#33",
+    "picturebookofmer00londiala#34"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -882,15 +883,16 @@
     "كيتيالآكلة",
     "جسرالعقلاءوالطحينالضائع",
     "صيادوجوثاموالسمكةالوهمية",
-    "عباءةالجزارودهاءالإسكافي"
+    "عباءةالجزارودهاءالإسكافي",
+    "حذاءالأسكافوخدعةاللحام"
   ],
   "last_story": {
     "date": "2026-12-30",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 33,
-    "title": "عباءة الجزار ودهاء الإسكافي",
-    "key": "picturebookofmer00londiala#33",
-    "title_fp": "عباءةالجزارودهاءالإسكافي"
+    "story_index": 34,
+    "title": "حذاء الأسكاف وخدعة اللحام",
+    "key": "picturebookofmer00londiala#34",
+    "title_fp": "حذاءالأسكافوخدعةاللحام"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
