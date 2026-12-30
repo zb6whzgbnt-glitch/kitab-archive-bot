@@ -449,7 +449,8 @@
     "picturebookofmer00londiala#30",
     "picturebookofmer00londiala#32",
     "picturebookofmer00londiala#33",
-    "picturebookofmer00londiala#34"
+    "picturebookofmer00londiala#34",
+    "picturebookofmer00londiala#35"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -884,15 +885,16 @@
     "جسرالعقلاءوالطحينالضائع",
     "صيادوجوثاموالسمكةالوهمية",
     "عباءةالجزارودهاءالإسكافي",
-    "حذاءالأسكافوخدعةاللحام"
+    "حذاءالأسكافوخدعةاللحام",
+    "حمارالطحانوحصانالطبيب"
   ],
   "last_story": {
     "date": "2026-12-30",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 34,
-    "title": "حذاء الأسكاف وخدعة اللحام",
-    "key": "picturebookofmer00londiala#34",
-    "title_fp": "حذاءالأسكافوخدعةاللحام"
+    "story_index": 35,
+    "title": "حمار الطحان وحصان الطبيب",
+    "key": "picturebookofmer00londiala#35",
+    "title_fp": "حمارالطحانوحصانالطبيب"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
