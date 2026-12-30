@@ -447,7 +447,8 @@
     "picturebookofmer00londiala#27",
     "picturebookofmer00londiala#28",
     "picturebookofmer00londiala#30",
-    "picturebookofmer00londiala#32"
+    "picturebookofmer00londiala#32",
+    "picturebookofmer00londiala#33"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -880,15 +881,16 @@
     "بوتينالمشنوق",
     "كيتيالآكلة",
     "جسرالعقلاءوالطحينالضائع",
-    "صيادوجوثاموالسمكةالوهمية"
+    "صيادوجوثاموالسمكةالوهمية",
+    "عباءةالجزارودهاءالإسكافي"
   ],
   "last_story": {
     "date": "2026-12-30",
     "identifier": "picturebookofmer00londiala",
-    "story_index": 32,
-    "title": "صيادو جوثام والسمكة الوهمية",
-    "key": "picturebookofmer00londiala#32",
-    "title_fp": "صيادوجوثاموالسمكةالوهمية"
+    "story_index": 33,
+    "title": "عباءة الجزار ودهاء الإسكافي",
+    "key": "picturebookofmer00londiala#33",
+    "title_fp": "عباءةالجزارودهاءالإسكافي"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
