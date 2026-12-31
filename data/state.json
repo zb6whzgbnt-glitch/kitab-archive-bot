@@ -454,7 +454,8 @@
     "picturebookofmer00londiala#36",
     "apicturebookofme43599gut#1",
     "apicturebookofme43599gut#2",
-    "apicturebookofme43599gut#3"
+    "apicturebookofme43599gut#3",
+    "apicturebookofme43599gut#4"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -894,15 +895,16 @@
     "العفريتوالمخلع",
     "تيلفيالخليةحيلةالليلالمظلم",
     "حيلةأولشبيجلفيجوفالحصان",
-    "حيلةالجدارالأبيضوالحمارالقارئ"
+    "حيلةالجدارالأبيضوالحمارالقارئ",
+    "حيلأولغلاسالماكر"
   ],
   "last_story": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "identifier": "apicturebookofme43599gut",
-    "story_index": 3,
-    "title": "حيلة الجدار الأبيض والحمار القارئ",
-    "key": "apicturebookofme43599gut#3",
-    "title_fp": "حيلةالجدارالأبيضوالحمارالقارئ"
+    "story_index": 4,
+    "title": "حيل أولغلاس الماكر",
+    "key": "apicturebookofme43599gut#4",
+    "title_fp": "حيلأولغلاسالماكر"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
