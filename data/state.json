@@ -452,7 +452,8 @@
     "picturebookofmer00londiala#34",
     "picturebookofmer00londiala#35",
     "picturebookofmer00londiala#36",
-    "apicturebookofme43599gut#1"
+    "apicturebookofme43599gut#1",
+    "apicturebookofme43599gut#2"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -890,15 +891,16 @@
     "حذاءالأسكافوخدعةاللحام",
     "حمارالطحانوحصانالطبيب",
     "العفريتوالمخلع",
-    "تيلفيالخليةحيلةالليلالمظلم"
+    "تيلفيالخليةحيلةالليلالمظلم",
+    "حيلةأولشبيجلفيجوفالحصان"
   ],
   "last_story": {
     "date": "2026-12-31",
     "identifier": "apicturebookofme43599gut",
-    "story_index": 1,
-    "title": "تيل في الخلية: حيلة الليل المظلم",
-    "key": "apicturebookofme43599gut#1",
-    "title_fp": "تيلفيالخليةحيلةالليلالمظلم"
+    "story_index": 2,
+    "title": "حيلة أولشبيجل في جوف الحصان",
+    "key": "apicturebookofme43599gut#2",
+    "title_fp": "حيلةأولشبيجلفيجوفالحصان"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
