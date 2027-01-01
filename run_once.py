@@ -15,6 +15,7 @@ from telegram.error import BadRequest, Forbidden
 load_dotenv()
 
 import state
+import supabase_store
 from bot import _bootstrap_subscribers, _token, deliver, prepare_story, validate_token
 
 log = logging.getLogger("kitab.run_once")
@@ -38,6 +39,7 @@ async def run() -> None:
         )
 
     payload = await asyncio.to_thread(prepare_story, True)
+    await asyncio.to_thread(supabase_store.save_story, payload)
     chats = state.subscribers()
     log.info(
         "prepared title=%s subscribers=%s",
