@@ -49,6 +49,8 @@ jobs:
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
           BOOTSTRAP_SUBSCRIBERS: ${{ secrets.BOOTSTRAP_SUBSCRIBERS }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           LOG_LEVEL: INFO
         run: python run_once.py
 
