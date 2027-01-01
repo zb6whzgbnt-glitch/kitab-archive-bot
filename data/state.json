@@ -455,7 +455,8 @@
     "apicturebookofme43599gut#1",
     "apicturebookofme43599gut#2",
     "apicturebookofme43599gut#3",
-    "apicturebookofme43599gut#4"
+    "apicturebookofme43599gut#4",
+    "apicturebookofme43599gut#5"
   ],
   "used_titles": [
     "الرسامالأبيوالدوقالمتكبر",
@@ -896,15 +897,16 @@
     "تيلفيالخليةحيلةالليلالمظلم",
     "حيلةأولشبيجلفيجوفالحصان",
     "حيلةالجدارالأبيضوالحمارالقارئ",
-    "حيلأولغلاسالماكر"
+    "حيلأولغلاسالماكر",
+    "مكرأولجلاسودهاءالحيل"
   ],
   "last_story": {
     "date": "2027-01-01",
     "identifier": "apicturebookofme43599gut",
-    "story_index": 4,
-    "title": "حيل أولغلاس الماكر",
-    "key": "apicturebookofme43599gut#4",
-    "title_fp": "حيلأولغلاسالماكر"
+    "story_index": 5,
+    "title": "مكر أولجلاس ودهاء الحيل",
+    "key": "apicturebookofme43599gut#5",
+    "title_fp": "مكرأولجلاسودهاءالحيل"
   },
   "language_cycle_index": 0,
   "fish_voice_gender": "male",
